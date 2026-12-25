@@ -424,12 +424,17 @@ class HttpTests(unittest.TestCase):
             self.assertIn(name, t)
         self.assertIn("/openapi.json", t)
         self.assertIn("Coming soon", t)
+        self.assertIn("PlayForge", t)
+        self.assertIn("https://imloveleejoy-code.github.io/playforge/", t)
 
     def test_server_card(self):
         st, h, b = _req(self.base + "/.well-known/mcp/server-card.json")
         self.assertEqual(st, 200)
         d = _json(b)
         self.assertEqual(d["name"], "ai-game-atlas")
+        self.assertEqual(d["brand"], "PlayForge")
+        self.assertEqual(d["title"], "PlayForge — AI Game Atlas MCP")
+        self.assertEqual(d["links"]["website"], "https://imloveleejoy-code.github.io/playforge/")
         self.assertEqual(d["version"], "1.0.0")
         self.assertEqual(d["endpoint"], "/mcp")
         self.assertEqual(d["transport"], "streamable-http")
@@ -444,6 +449,8 @@ class HttpTests(unittest.TestCase):
         self.assertEqual(st, 200)
         o = _json(b)
         self.assertEqual(o["openapi"], "3.1.0")
+        self.assertIn("PlayForge", o["info"]["title"])
+        self.assertEqual(o["externalDocs"]["url"], "https://imloveleejoy-code.github.io/playforge/")
         self.assertEqual(o["servers"][0]["url"], self.base)
         self.assertEqual(set(o["paths"]), {f"/api/{n}" for n in atlas.TOOL_NAMES})
         for name, p in o["paths"].items():
