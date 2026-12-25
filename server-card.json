@@ -1,0 +1,136 @@
+{
+ "name": "ai-game-atlas",
+ "title": "AI Game Atlas MCP",
+ "version": "1.0.0",
+ "agent_v": "1.1",
+ "description": "Free, deterministic data for AI-made indie games and game-development prompts: 258 verified AI indie games (with the store's own AI disclosure excerpt), 105 original game prompts (10 free full samples; paid prompts show a 2-line preview and 'Coming soon' price only), 60 prompt categories and 64 Build Your Own platforms, toolkits, assets and creators.",
+ "transport": "streamable-http",
+ "endpoint": "/mcp",
+ "auth": "none",
+ "cors": true,
+ "tools": [
+  {
+   "name": "search_ai_indie_games",
+   "title": "Search AI Indie Games (258 verified titles)",
+   "description": "Search 258 verified AI-native or AI-disclosed indie games from the AI Game Atlas catalog (Steam 148, itch.io 63, Browser 20, Mobile 12, Roblox 10, YouTube 5). Filter by platform (Steam, itch.io, Mobile, Roblox, Browser, YouTube), pricing (free, freemium, paid, open_source) and year. Each result returns the verified link, platform, pricing, year, summary (EN/KO), best-for line, AI-use types (AI-Text, AI-Art, AI-Code, AI-Live, ...), the store page's own ai_disclosure_excerpt where captured (230 of 258; disclosure_captured =false means no excerpt was recorded, not that the game hides AI use) and tags. When to call: 'find AI-made horror games on Steam', 'free AI Roblox games', 'new 2026 AI indie games', 'which games use AI voice?'. Args: query (string; use '*' to browse with filters only), platform?, pricing?, year?, limit (1-50, default 10). Returns total_matches, returned, loose_match and results[]. Deterministic keyword ranking, read-only, no LLM, no network; free 20 tool calls per client key per UTC day.",
+   "annotations": {
+    "title": "Search AI Indie Games (258 verified titles)",
+    "readOnlyHint": true,
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false
+   }
+  },
+  {
+   "name": "search_game_prompts",
+   "title": "Search Game Prompts (105 templates, 10 free samples)",
+   "description": "Search 105 original, commercial-safe game-development prompt templates (VFX, characters, items, world tilesets, UI/HUD, 3D textures, code/shaders, game design, audio/BGM/SFX, store & marketing art). Free-sample prompts (free_sample=true, 10 of 105) return the FULL English prompt_en, negative_rules and variables, ready to paste. Paid prompts return only a 2-line preview, the listed single/pack price and status 'Coming soon' — checkout is not live and there is no purchase link. Filter by category (top id, sub id or dataset category), model (gpt-image-2, midjourney, flux, nano-banana, claude, codex, gemini, suno, ...), art_style (pixel, anime, semi_realistic, stylized_3d, low_poly, dark_fantasy, casual, flat_vector, realistic, n/a) and free_only. When to call: 'give me a free frost nova VFX prompt', 'pixel tileset prompt for GPT Image', 'Steam capsule prompt', 'game boss music prompt'. Args: query (string; use '*' to browse with filters only), category?, model?, art_style?, free_only? (bool), limit (1-50, default 10). Returns total_matches, returned, loose_match, results[] and honest_notes. Deterministic, read-only, no LLM, no network; free 20 tool calls per client key per UTC day.",
+   "annotations": {
+    "title": "Search Game Prompts (105 templates, 10 free samples)",
+    "readOnlyHint": true,
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false
+   }
+  },
+  {
+   "name": "list_prompt_categories",
+   "title": "List Prompt Categories (10 x 6 = 60)",
+   "description": "List the game-prompt taxonomy: 10 top categories (vfx, characters, items, world, ui, textures-3d, code, design, audio, marketing) x 6 subcategories = 60 categories, with prompt counts, free-sample ids, search keywords and Korean descriptions. Optionally pass top_category (top id, slug, title or subcategory id) to get one top category with its 6 subcategories. When to call: 'what prompt categories exist?', 'VFX 카테고리 구성 보여줘', 'which categories have free samples?'. Args: top_category? (string). Returns total_top_categories, total_subcategories, total_prompts, free_samples, cross_tagged_prompts, top_categories[]. Deterministic, read-only; free 20 tool calls per client key per UTC day.",
+   "annotations": {
+    "title": "List Prompt Categories (10 x 6 = 60)",
+    "readOnlyHint": true,
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false
+   }
+  },
+  {
+   "name": "get_build_resources",
+   "title": "Get Build Resources (64 platforms, tools, assets, creators)",
+   "description": "Search the Build Your Own shelf of 64 verified resources from the AI Game Atlas catalog: AI game platforms (14), dev toolkits & hubs (16), asset stores & packs (18) and YouTube creators (16). Filter by category (ai_platforms, tools, assets, creators) and/or keywords. Each result returns the verified link, category, pricing, summaries (EN/KO), best-for line, tags and featured flag. When to call: 'what AI tools make games from prompts?', 'best free 3D asset stores', 'Godot learning YouTube channels', 'game dev toolkits'. Args: category? (ai_platforms|tools|assets|creators), query? (optional), limit (1-50, default 10). Returns total_matches, returned, loose_match, results[]. Deterministic, read-only, no LLM, no network; free 20 tool calls per client key per UTC day.",
+   "annotations": {
+    "title": "Get Build Resources (64 platforms, tools, assets, creators)",
+    "readOnlyHint": true,
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false
+   }
+  }
+ ],
+ "discovery": {
+  "llms_txt": "/llms.txt",
+  "server_card": "/.well-known/mcp/server-card.json",
+  "openapi": "/openapi.json",
+  "health": "/health",
+  "api_base": "/api"
+ },
+ "dataset": {
+  "games": 258,
+  "games_with_disclosure_excerpt": 230,
+  "resources": 64,
+  "prompts": 105,
+  "free_sample_prompts": 10,
+  "paid_prompts": 95,
+  "prompt_top_categories": 10,
+  "prompt_subcategories": 60,
+  "platform_counts": {
+   "Steam": 148,
+   "itch.io": 63,
+   "Browser": 20,
+   "YouTube": 5,
+   "Mobile": 12,
+   "Roblox": 10
+  },
+  "resource_category_counts": [
+   {
+    "id": "ai_platforms",
+    "name_en": "AI Game Platforms",
+    "name_ko": "AI 게임 플랫폼",
+    "count": 14
+   },
+   {
+    "id": "tools",
+    "name_en": "Dev Toolkits & Hubs",
+    "name_ko": "개발 툴킷 & 허브",
+    "count": 16
+   },
+   {
+    "id": "assets",
+    "name_en": "Asset Stores & Packs",
+    "name_ko": "에셋 스토어 & 팩",
+    "count": 18
+   },
+   {
+    "id": "creators",
+    "name_en": "YouTube Creators",
+    "name_ko": "유튜브 크리에이터",
+    "count": 16
+   }
+  ],
+  "checkout_status": "coming_soon",
+  "paid_prompt_bodies_included": false,
+  "verified_date": "2026-12-24"
+ },
+ "free_plan": {
+  "free_calls_per_day": 20,
+  "reset": "UTC midnight",
+  "auth": "none",
+  "api_key_required": false,
+  "client_key": "X-Client-Key header, else first X-Forwarded-For IP, else socket IP",
+  "upgrade_mode": "off",
+  "paid_plans": false,
+  "checkout_links": false,
+  "note": "First 20 tool call(s) per client key per UTC day are free; no auth, no API key, no billing. This server is free — there are no paid plans or checkout links."
+ },
+ "rate_limit": {
+  "enabled": true,
+  "max_calls": 60,
+  "window_seconds": 60.0,
+  "applies_to": "POST /mcp tools/call and /api/* only"
+ },
+ "links": {
+  "github": "https://github.com/imloveleejoy-code/ai-game-atlas-mcp",
+  "tool_hub": "https://imloveleejoy-code.github.io/joyleestudio-tools/"
+ }
+}

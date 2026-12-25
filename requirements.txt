@@ -1,0 +1,5 @@
+# ai-game-atlas-mcp — no third-party dependencies.
+# atlas.py and server.py use the Python 3.12 standard library only
+# (http.server, json, re, threading, urllib.parse, datetime, pathlib, ...).
+# This file is intentionally dependency-free so the image stays tiny and hosting stays $0
+# on Render Free / any free container host.

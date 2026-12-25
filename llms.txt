@@ -1,0 +1,70 @@
+# AI Game Atlas MCP (ai-game-atlas)
+
+Free, deterministic, read-only data for AI-made indie games and game-development prompts — for ChatGPT, Claude, Cursor, Gemini CLI and any MCP client. 322 verified catalog links (258 AI indie games + 64 Build Your Own resources) and 105 original game prompts across 10 top x 6 sub = 60 categories. Python stdlib only; no LLM, no external API calls, no network. No personal data is collected or stored.
+
+## Endpoints
+- MCP (Streamable HTTP, JSON-RPC 2.0, stateless): POST /mcp
+- Health: GET /health
+- Server card: GET /.well-known/mcp/server-card.json
+- OpenAPI 3.1 (ChatGPT Custom GPT Actions): GET /openapi.json
+- REST mirror of the tools (POST JSON body or GET query string): /api/search_ai_indie_games, /api/search_game_prompts, /api/list_prompt_categories, /api/get_build_resources
+- Transport: streamable-http (stateless), CORS enabled (Access-Control-Allow-Origin: *)
+- Auth: none — free 20 tool calls per client key per UTC day (client key = X-Client-Key header, else first X-Forwarded-For IP, else socket IP); no paid plans, no checkout links (UPGRADE_MODE=off)
+
+## Dataset
+- Games: 258 verified AI-native or AI-disclosed indie games (Steam 148, itch.io 63, Browser 20, Mobile 12, Roblox 10, YouTube 5); 230 carry the store page's own AI disclosure excerpt.
+- Prompts: 105 original, commercial-safe prompt templates — 10 free samples (full prompt + negative rules) and 95 paid prompts (2-line preview + listed price, status "Coming soon"; paid prompt bodies are NOT included).
+- Categories: 10 top x 6 sub = 60 categories.
+- Build Your Own: 64 resources (AI game platforms 14, dev toolkits & hubs 16, asset stores & packs 18, YouTube creators 16).
+- Verified date: 2026-12-24.
+
+## Tools
+
+### search_ai_indie_games — Search AI Indie Games (258 verified titles)
+Arguments: query (string, required; use "*" or "" to browse with filters only); optional platform (Steam|itch.io|Mobile|Roblox|Browser|YouTube); pricing (free|freemium|paid|open_source); year (integer); limit (1-50, default 10).
+Returns: status, tool, query, filters, dataset{total_games, platform_counts, pricing_counts, verified_date}, total_matches, returned, loose_match, results[{id, title, url, platform, pricing, year, developer, summary_en, summary_ko, best_for_en, best_for_ko, ai_use_types, ai_disclosure_excerpt, disclosure_captured, tags, steam_appid, source_type, featured, verified_date}], honest_notes.
+Notes: url is the verified store/official link. ai_disclosure_excerpt is the store's own AI disclosure text where captured (230 of 258); disclosure_captured=false means no excerpt was recorded for that entry — not that AI use is hidden.
+
+### search_game_prompts — Search Game Prompts (105 templates, 10 free samples)
+Arguments: query (string, required; "*" or "" to browse); optional category (top id: vfx|characters|items|world|ui|textures-3d|code|design|audio|marketing; sub id e.g. skill-impact; or dataset category e.g. vfx_skill_effect); model (gpt-image-2|midjourney|flux|nano-banana|claude|codex|gemini|gpt-astra|suno|udio|krea|qwen-image|elevenlabs-sfx|elevenlabs-voice|seedream); art_style (pixel|anime|semi_realistic|stylized_3d|low_poly|dark_fantasy|casual|flat_vector|realistic|n/a); free_only (boolean); limit (1-50, default 10).
+Returns: status, tool, query, filters, dataset{total_prompts, free_samples, paid_prompts, checkout_status, paid_prompt_bodies_included, verified_date}, total_matches, returned, loose_match, results[], honest_notes.
+- free_sample=true result: id, title_en, title_ko, status "free_sample", free_sample true, category{top, top_title_en, top_title_ko, sub, sub_title_en, sub_title_ko, dataset_category}, prompt_en (full), negative_rules[], variables[], target_models[], model_groups[], art_style, media_type, modality, aspect_ratio, suggested_resolution, engine_hint[], tags[], license_note, commercial_use, source_type, prompt_words, prompt_chars, verified_date.
+- paid result: id, title_en, title_ko, status "Coming soon", free_sample false, category{...}, preview_lines[2], preview_note, purchase_status "coming_soon", price{currency, single_usd, pack{id, title_en, title_ko, price_usd}, mega_bundle_usd}, target_models[], model_groups[], art_style, media_type, modality, aspect_ratio, suggested_resolution, engine_hint[], tags[], license_note, commercial_use, source_type, prompt_words, prompt_chars, verified_date.
+Paid prompts never include the prompt body, negative rules or variables. There is no purchase link.
+
+### list_prompt_categories — List Prompt Categories (10 x 6 = 60)
+Arguments: optional top_category (top id, slug, title, or a subcategory id to return its parent top category).
+Returns: status, tool, top_category, matched_subcategory, total_top_categories, total_subcategories, total_prompts, free_samples, returned_top_categories, cross_tagged_prompts, checkout_status, top_categories[{id, slug, title_en, title_ko, tagline_ko, description_ko, icon, color, dataset_category, prompt_count, free_sample_count, subcategories[{id, slug, title_en, title_ko, description_ko, search_keywords[], prompt_count, free_sample_count, free_sample_ids[], seed_prompt_ids_count}]}], honest_notes.
+
+### get_build_resources — Get Build Resources (64 platforms, tools, assets, creators)
+Arguments: optional category (ai_platforms|tools|assets|creators); optional query (string); limit (1-50, default 10).
+Returns: status, tool, query, filters, dataset{total_resources, category_counts, verified_date}, total_matches, returned, loose_match, results[{id, title, url, category, category_name_en, category_name_ko, summary_en, summary_ko, best_for_en, best_for_ko, pricing, tags, source_type, featured, verified_date}], honest_notes.
+
+## Common conventions
+- Every tool result has "status": "ok" or "status": "error" (with error{code, message, field?, valid_values?}).
+- Query matching: all query words must match (AND) across title, tags, AI-use types, summaries and category names; when nothing matches every word, the server falls back to any-word matches and sets loose_match=true.
+- Ranking is deterministic keyword scoring — not an LLM judgement. Same input -> byte-identical output.
+- limit is clamped to 1-50 (default 10). total_matches tells you how many matched before the limit.
+- Errors (HTTP /api/*): 400 invalid arguments; 429 free quota exceeded or rate limited; 413 body too large; 404 unknown path/tool.
+- MCP errors: JSON-RPC -32029 rate limited, -32030 free_quota_exceeded (with data.resets_at and data.retry_after_seconds), -32601 method not found, -32602 invalid params, -32700 parse error.
+
+## Free plan (no auth, no API key, no billing)
+- Free quota: 20 tool calls per client key per UTC day (X-Client-Key header, else first X-Forwarded-For IP, else socket IP). Quota exceeded -> HTTP 429, JSON-RPC error code -32030, data.code "free_quota_exceeded" with resets_at and retry_after_seconds.
+- upgrade_mode: "off" — there are no paid plans, checkout links or payment buttons.
+- Rate limit: tools/call and /api/* 60 calls per 60s per client IP (HTTP 429, JSON-RPC error code -32029). initialize, tools/list, /health, /llms.txt, /openapi.json and the server card are never rate limited.
+- Personal data: none collected. No accounts, cookies or tracking. Client IP / X-Client-Key is used in memory only for quota counting (UTC day) and is not persisted.
+
+## Examples
+curl -s https://ai-game-atlas-mcp.onrender.com/health
+
+curl -s -X POST https://ai-game-atlas-mcp.onrender.com/mcp -H 'Content-Type: application/json' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"search_ai_indie_games","arguments":{"query":"AI companion","platform":"Steam","limit":3}}}'
+
+curl -s -X POST https://ai-game-atlas-mcp.onrender.com/api/search_game_prompts -H 'Content-Type: application/json' \
+  -d '{"query":"frost nova","free_only":false,"limit":3}'
+
+curl -s "https://ai-game-atlas-mcp.onrender.com/api/list_prompt_categories?top_category=vfx"
+
+## Links
+- GitHub: https://github.com/imloveleejoy-code/ai-game-atlas-mcp
+- MCPlix Tool Hub: https://imloveleejoy-code.github.io/joyleestudio-tools/
