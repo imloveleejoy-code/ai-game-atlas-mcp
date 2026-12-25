@@ -23,6 +23,19 @@ from pathlib import Path
 TOOLS = ["search_ai_indie_games", "search_game_prompts", "list_prompt_categories", "get_build_resources"]
 
 
+class Headers(dict):
+    """Case-insensitive header mapping (Render's proxy lower-cases some header names)."""
+
+    def __init__(self, items):
+        super().__init__((str(k).lower(), v) for k, v in dict(items).items())
+
+    def get(self, key, default=None):
+        return super().get(str(key).lower(), default)
+
+    def __getitem__(self, key):
+        return super().__getitem__(str(key).lower())
+
+
 def _req(url, method="GET", payload=None, headers=None, raw_body=None, timeout=90):
     hdrs = {"Accept": "application/json, text/event-stream", "User-Agent": "ai-game-atlas-smoke/1.0"}
     if headers:
@@ -38,10 +51,10 @@ def _req(url, method="GET", payload=None, headers=None, raw_body=None, timeout=9
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             body = resp.read()
-            return resp.status, dict(resp.headers), body, time.time() - t0
+            return resp.status, Headers(resp.headers), body, time.time() - t0
     except urllib.error.HTTPError as e:
         body = e.read()
-        return e.code, dict(e.headers), body, time.time() - t0
+        return e.code, Headers(e.headers), body, time.time() - t0
 
 
 def _json(body):
@@ -91,27 +104,30 @@ def main() -> int:
 
     st, h, b, el = _req(base + "/llms.txt")
     t = b.decode("utf-8", "replace")
-    ok = st == 200 and all(x in t for x in TOOLS) and "/openapi.json" in t
+    ok = st == 200 and all(x in t for x in TOOLS) and "/openapi.json" in t and "PlayForge" in t
     if out is not None:
         (out / "llms.txt").write_text(t, encoding="utf-8")
     record("GET /llms.txt", ok, st, el, f"{len(b):,} B", None, h)
 
     st, h, b, el = _req(base + "/.well-known/mcp/server-card.json")
     d = _json(b) or {}
-    ok = st == 200 and d.get("name") == "ai-game-atlas" and len(d.get("tools", [])) == 4 and d.get("discovery", {}).get("openapi") == "/openapi.json"
+    ok = (st == 200 and d.get("name") == "ai-game-atlas" and d.get("brand") == "PlayForge"
+          and len(d.get("tools", [])) == 4 and d.get("discovery", {}).get("openapi") == "/openapi.json"
+          and d.get("links", {}).get("website") == "https://imloveleejoy-code.github.io/playforge/")
     if out is not None:
         (out / "server-card.json").write_text(b.decode("utf-8"), encoding="utf-8")
-    record("GET /.well-known/mcp/server-card.json", ok, st, el, f"name={d.get('name')} tools={len(d.get('tools', []))}", None, h)
+    record("GET /.well-known/mcp/server-card.json", ok, st, el, f"name={d.get('name')} brand={d.get('brand')} tools={len(d.get('tools', []))}", None, h)
 
     st, h, b, el = _req(base + "/openapi.json")
     d = _json(b) or {}
-    ok = st == 200 and d.get("openapi", "").startswith("3.1") and set(d.get("paths", {})) == {f"/api/{n}" for n in TOOLS}
+    ok = (st == 200 and d.get("openapi", "").startswith("3.1") and set(d.get("paths", {})) == {f"/api/{n}" for n in TOOLS}
+          and "PlayForge" in d.get("info", {}).get("title", ""))
     if out is not None:
         (out / "openapi.json").write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     record("GET /openapi.json", ok, st, el, f"openapi={d.get('openapi')} paths={len(d.get('paths', {}))}", None, h)
 
     st, h, b, el = _req(base + "/", headers={"Accept": "text/html"})
-    ok = st == 200 and b"AI Game Atlas MCP" in b
+    ok = st == 200 and b"PlayForge" in b and b"AI Game Atlas MCP" in b
     record("GET / (HTML)", ok, st, el, f"{len(b):,} B", None, h)
 
     st, h, b, el = _req(base + "/mcp", method="OPTIONS")
