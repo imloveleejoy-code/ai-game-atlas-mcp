@@ -1,0 +1,1451 @@
+{
+ "meta": {
+  "title": "게임 프롬프트 대형 상점 — 카테고리 메뉴 구조(IA)",
+  "version": "1.0",
+  "date": "2026-12-24",
+  "top_category_count": 10,
+  "subcategory_count": 60,
+  "total_prompts": 105,
+  "free_samples": 10,
+  "view_order": [
+   "vfx",
+   "characters",
+   "items",
+   "world",
+   "ui",
+   "textures-3d",
+   "code",
+   "design",
+   "audio",
+   "marketing"
+  ]
+ },
+ "top_categories": [
+  {
+   "id": "vfx",
+   "slug": "vfx",
+   "title_en": "VFX & Skill Effects",
+   "title_ko": "VFX · 스킬 이펙트",
+   "tagline_ko": "스킬·폭발·힐·버프·소환 이펙트를 게임 에셋 레퍼런스로",
+   "description_ko": "정사각 중앙 구도, 단색 배경, no-text/no-character 네거티브 규칙이 표준. 스프라이트·파티클·셰이더 레퍼런스로 바로 사용.",
+   "icon": "sparkles",
+   "color": "#22d3ee",
+   "dataset_category": "vfx_skill_effect",
+   "prompt_count": 12,
+   "free_sample_count": 2,
+   "subcategories": [
+    {
+     "id": "skill-impact",
+     "slug": "skill-impact",
+     "title_en": "Skill Impact & Explosion",
+     "title_ko": "스킬 임팩트 · 폭발",
+     "description_ko": "한 방의 타격감을 주는 원형/방사형 폭발 이펙트",
+     "search_keywords": [
+      "skill effect",
+      "impact",
+      "explosion",
+      "스킬 이펙트",
+      "폭발"
+     ],
+     "seed_prompt_ids": [
+      "VFX-001",
+      "VFX-002"
+     ],
+     "seed_count": 2,
+     "prompt_count": 3,
+     "free_sample_count": 2,
+     "free_sample_ids": [
+      "VFX-001",
+      "VFX-002"
+     ]
+    },
+    {
+     "id": "elemental-vfx",
+     "slug": "elemental-vfx",
+     "title_en": "Elemental VFX",
+     "title_ko": "원소 이펙트 (화염·냉기·번개·독)",
+     "description_ko": "원소별 색·형태 규칙을 고정한 이펙트",
+     "search_keywords": [
+      "fire",
+      "ice",
+      "lightning",
+      "poison",
+      "원소"
+     ],
+     "seed_prompt_ids": [
+      "VFX-002",
+      "VFX-003",
+      "VFX-004",
+      "VFX-007"
+     ],
+     "seed_count": 4,
+     "prompt_count": 4,
+     "free_sample_count": 1,
+     "free_sample_ids": [
+      "VFX-002"
+     ]
+    },
+    {
+     "id": "heal-buff-shield",
+     "slug": "heal-buff-shield",
+     "title_en": "Heal, Buff & Shield",
+     "title_ko": "힐 · 버프 · 실드",
+     "description_ko": "회복 오라·강화 룬·보호막 이펙트",
+     "search_keywords": [
+      "heal",
+      "buff",
+      "shield",
+      "aura",
+      "힐"
+     ],
+     "seed_prompt_ids": [
+      "VFX-005",
+      "VFX-006"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "slash-projectile-trail",
+     "slug": "slash-projectile-trail",
+     "title_en": "Slash, Projectile & Trails",
+     "title_ko": "참격 · 투사체 · 궤적",
+     "description_ko": "베기 아크, 대시 잔상, 비행 궤적",
+     "search_keywords": [
+      "slash",
+      "projectile",
+      "trail",
+      "dash",
+      "참격"
+     ],
+     "seed_prompt_ids": [
+      "VFX-008",
+      "VFX-011"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "summon-portal-rune",
+     "slug": "summon-portal-rune",
+     "title_en": "Summon, Portal & Rune Circles",
+     "title_ko": "소환 · 포탈 · 마법진",
+     "description_ko": "바닥 마법진·포탈·소환 룬",
+     "search_keywords": [
+      "summon",
+      "portal",
+      "magic circle",
+      "rune",
+      "마법진"
+     ],
+     "seed_prompt_ids": [
+      "VFX-009"
+     ],
+     "seed_count": 1,
+     "prompt_count": 1,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "ambient-particles-weather",
+     "slug": "ambient-particles-weather",
+     "title_en": "Ambient Particles & Weather",
+     "title_ko": "환경 파티클 · 날씨",
+     "description_ko": "불씨·눈·재·비·안개 오버레이",
+     "search_keywords": [
+      "particles",
+      "weather",
+      "rain",
+      "snow",
+      "fog",
+      "파티클"
+     ],
+     "seed_prompt_ids": [
+      "VFX-012"
+     ],
+     "seed_count": 1,
+     "prompt_count": 1,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    }
+   ]
+  },
+  {
+   "id": "characters",
+   "slug": "characters",
+   "title_en": "Characters, Monsters & Bosses",
+   "title_ko": "캐릭터 · 몬스터 · 보스",
+   "tagline_ko": "턴어라운드·초상화·픽셀 스프라이트시트·보스까지",
+   "description_ko": "캐릭터 정체성을 고정하는 기준 앵커와 방향/애니메이션 시트 파이프라인, 몬스터·보스·Roblox 아바타 포함.",
+   "icon": "user-round",
+   "color": "#a78bfa",
+   "dataset_category": "character_turnaround",
+   "prompt_count": 17,
+   "free_sample_count": 1,
+   "subcategories": [
+    {
+     "id": "turnaround-sheet",
+     "slug": "turnaround-sheet",
+     "title_en": "Turnaround Sheets",
+     "title_ko": "턴어라운드 시트 (3면·4면·8방향)",
+     "description_ko": "전·후·측면/8방향 일관성 시트",
+     "search_keywords": [
+      "turnaround",
+      "reference sheet",
+      "3 view",
+      "4 view",
+      "턴어라운드"
+     ],
+     "seed_prompt_ids": [
+      "CHAR-015",
+      "CHAR-016",
+      "CHAR-017"
+     ],
+     "seed_count": 3,
+     "prompt_count": 3,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "portrait-expression",
+     "slug": "portrait-expression",
+     "title_en": "Portraits, Expressions & Box Art",
+     "title_ko": "초상화 · 표정 · 박스아트",
+     "description_ko": "캐릭터 셀렉트/대화창용 고해상도 초상",
+     "search_keywords": [
+      "portrait",
+      "expression",
+      "box art",
+      "초상화"
+     ],
+     "seed_prompt_ids": [
+      "CHAR-001",
+      "CHAR-012"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "pixel-spritesheet",
+     "slug": "pixel-spritesheet",
+     "title_en": "Pixel Spritesheets & Animation Sheets",
+     "title_ko": "픽셀/도트 스프라이트 · 애니메이션 시트",
+     "description_ko": "걷기·달리기·공격·대기 프레임 그리드",
+     "search_keywords": [
+      "pixel art",
+      "sprite sheet",
+      "animation",
+      "jrpg",
+      "스프라이트"
+     ],
+     "seed_prompt_ids": [
+      "CHAR-002",
+      "CHAR-003",
+      "CHAR-004",
+      "CHAR-005",
+      "CHAR-006",
+      "CHAR-007",
+      "CHAR-011",
+      "CHAR-013"
+     ],
+     "seed_count": 8,
+     "prompt_count": 8,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "monster-enemy",
+     "slug": "monster-enemy",
+     "title_en": "Monsters & Enemies",
+     "title_ko": "몬스터 · 일반 적",
+     "description_ko": "슬라임·언데드·비행몬스터 등",
+     "search_keywords": [
+      "monster",
+      "enemy",
+      "creature",
+      "slime",
+      "몬스터"
+     ],
+     "seed_prompt_ids": [
+      "CHAR-008",
+      "CHAR-009",
+      "CHAR-014"
+     ],
+     "seed_count": 3,
+     "prompt_count": 3,
+     "free_sample_count": 1,
+     "free_sample_ids": [
+      "CHAR-014"
+     ]
+    },
+    {
+     "id": "boss-creature",
+     "slug": "boss-creature",
+     "title_en": "Boss & Giant Creatures",
+     "title_ko": "보스 · 거대 몬스터",
+     "description_ko": "드래곤·거신 등 보스 컨셉",
+     "search_keywords": [
+      "boss",
+      "dragon",
+      "giant",
+      "보스"
+     ],
+     "seed_prompt_ids": [
+      "CHAR-015"
+     ],
+     "seed_count": 1,
+     "prompt_count": 1,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "roblox-3d-avatar",
+     "slug": "roblox-3d-avatar",
+     "title_en": "3D & Roblox Avatars",
+     "title_ko": "3D · Roblox 아바타",
+     "description_ko": "블록형 아바타·스타일라이즈드 3D 캐릭터",
+     "search_keywords": [
+      "roblox",
+      "avatar",
+      "3d character",
+      "아바타"
+     ],
+     "seed_prompt_ids": [
+      "CHAR-010",
+      "CHAR-016",
+      "CHAR-017"
+     ],
+     "seed_count": 3,
+     "prompt_count": 3,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    }
+   ]
+  },
+  {
+   "id": "items",
+   "slug": "items",
+   "title_en": "Items, Equipment & Icons",
+   "title_ko": "아이템 · 장비 · 아이콘",
+   "tagline_ko": "무기·방어구·포션·재화·유물 아이콘 시트",
+   "description_ko": "인벤토리/상점용 아이콘을 일관된 앵글·등급으로 시트 단위 생성.",
+   "icon": "sword",
+   "color": "#f59e0b",
+   "dataset_category": "item_icon",
+   "prompt_count": 10,
+   "free_sample_count": 2,
+   "subcategories": [
+    {
+     "id": "weapons",
+     "slug": "weapons",
+     "title_en": "Weapons",
+     "title_ko": "무기 (검·도끼·창·활·SF)",
+     "description_ko": "근접·원거리·SF 무기 아이콘",
+     "search_keywords": [
+      "weapon",
+      "sword",
+      "bow",
+      "axe",
+      "무기"
+     ],
+     "seed_prompt_ids": [
+      "ITEM-003",
+      "ITEM-008"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "armor-gear",
+     "slug": "armor-gear",
+     "title_en": "Armor & Gear",
+     "title_ko": "방어구 · 장비",
+     "description_ko": "투구·갑옷·장갑·장화·방패",
+     "search_keywords": [
+      "armor",
+      "helmet",
+      "shield",
+      "방어구"
+     ],
+     "seed_prompt_ids": [
+      "ITEM-005"
+     ],
+     "seed_count": 1,
+     "prompt_count": 1,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "potions-consumables",
+     "slug": "potions-consumables",
+     "title_en": "Potions & Consumables",
+     "title_ko": "포션 · 소모품",
+     "description_ko": "체력/마나 포션, 희귀도 5단계",
+     "search_keywords": [
+      "potion",
+      "consumable",
+      "포션"
+     ],
+     "seed_prompt_ids": [
+      "ITEM-004"
+     ],
+     "seed_count": 1,
+     "prompt_count": 1,
+     "free_sample_count": 1,
+     "free_sample_ids": [
+      "ITEM-004"
+     ]
+    },
+    {
+     "id": "currency-resources",
+     "slug": "currency-resources",
+     "title_en": "Currency, Resources & Gems",
+     "title_ko": "재화 · 재료 · 보석",
+     "description_ko": "코인·보석·재료(요리/방치형 포함)",
+     "search_keywords": [
+      "coin",
+      "gem",
+      "currency",
+      "resource",
+      "재화"
+     ],
+     "seed_prompt_ids": [
+      "ITEM-006",
+      "ITEM-010"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "relic-card-cursed",
+     "slug": "relic-card-cursed",
+     "title_en": "Relics, Cards & Cursed Items",
+     "title_ko": "유물 · 카드 · 저주 아이템",
+     "description_ko": "로그라이크 유물·저주 아이템",
+     "search_keywords": [
+      "relic",
+      "card",
+      "cursed",
+      "roguelike",
+      "유물"
+     ],
+     "seed_prompt_ids": [
+      "ITEM-007"
+     ],
+     "seed_count": 1,
+     "prompt_count": 1,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "icon-sheets-ranks",
+     "slug": "icon-sheets-ranks",
+     "title_en": "Icon Sheets & Rarity Frames",
+     "title_ko": "아이콘 시트 · 등급 프레임",
+     "description_ko": "4x4/4x3 시트, 픽셀 아이콘, 등급 테두리",
+     "search_keywords": [
+      "icon sheet",
+      "inventory",
+      "rarity",
+      "아이콘 시트"
+     ],
+     "seed_prompt_ids": [
+      "ITEM-001",
+      "ITEM-002",
+      "ITEM-009"
+     ],
+     "seed_count": 3,
+     "prompt_count": 3,
+     "free_sample_count": 1,
+     "free_sample_ids": [
+      "ITEM-009"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "slug": "world",
+   "title_en": "World, Environments & Tilesets",
+   "title_ko": "배경 · 월드 · 타일셋",
+   "tagline_ko": "심리스 타일셋·아이소메트릭·패럴랙스·던전·월드맵",
+   "description_ko": "배경·맵 제작에 바로 쓰는 타일셋, 패럴랙스 레이어, 모듈러 키트, 월드맵 스탬프.",
+   "icon": "map",
+   "color": "#34d399",
+   "dataset_category": "environment_tileset",
+   "prompt_count": 11,
+   "free_sample_count": 2,
+   "subcategories": [
+    {
+     "id": "seamless-tilesets",
+     "slug": "seamless-tilesets",
+     "title_en": "Seamless Tilesets",
+     "title_ko": "심리스 타일셋",
+     "description_ko": "32px 타일 아틀라스, 바이옴별 타일",
+     "search_keywords": [
+      "tileset",
+      "seamless",
+      "pixel tiles",
+      "타일셋"
+     ],
+     "seed_prompt_ids": [
+      "ENV-003",
+      "ENV-007"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 1,
+     "free_sample_ids": [
+      "ENV-007"
+     ]
+    },
+    {
+     "id": "isometric-maps",
+     "slug": "isometric-maps",
+     "title_en": "Isometric & 45° Top-Down Maps",
+     "title_ko": "아이소메트릭 맵 · 45° 탑다운",
+     "description_ko": "등각/45도 탑다운 씬·던전 타일",
+     "search_keywords": [
+      "isometric",
+      "topdown",
+      "45 degree",
+      "아이소메트릭"
+     ],
+     "seed_prompt_ids": [
+      "ENV-002",
+      "ENV-008",
+      "ENV-010"
+     ],
+     "seed_count": 3,
+     "prompt_count": 3,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "parallax-backgrounds",
+     "slug": "parallax-backgrounds",
+     "title_en": "Parallax Layered Backgrounds",
+     "title_ko": "패럴랙스 배경 (레이어)",
+     "description_ko": "2~4레이어 스크롤 배경",
+     "search_keywords": [
+      "parallax",
+      "background",
+      "layers",
+      "패럴랙스"
+     ],
+     "seed_prompt_ids": [
+      "ENV-004",
+      "ENV-009"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "dungeon-interior",
+     "slug": "dungeon-interior",
+     "title_en": "Dungeon & Interior Kits",
+     "title_ko": "던전 · 실내 키트",
+     "description_ko": "던전 룸 키트, 실내 모듈",
+     "search_keywords": [
+      "dungeon",
+      "interior",
+      "room kit",
+      "던전"
+     ],
+     "seed_prompt_ids": [
+      "ENV-012"
+     ],
+     "seed_count": 1,
+     "prompt_count": 1,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "biomes-landmarks",
+     "slug": "biomes-landmarks",
+     "title_en": "Biomes & Landmarks",
+     "title_ko": "바이옴 · 랜드마크",
+     "description_ko": "마을·수도원·숲·동굴 씬",
+     "search_keywords": [
+      "village",
+      "forest",
+      "cavern",
+      "biome",
+      "마을"
+     ],
+     "seed_prompt_ids": [
+      "ENV-001",
+      "ENV-003"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "worldmap-props",
+     "slug": "worldmap-props",
+     "title_en": "World Maps, Props & Weather Overlays",
+     "title_ko": "월드맵 · 프롭 · 날씨 오버레이",
+     "description_ko": "월드맵 스탬프, 프롭, 날씨 레이어",
+     "search_keywords": [
+      "world map",
+      "props",
+      "weather",
+      "월드맵"
+     ],
+     "seed_prompt_ids": [
+      "ENV-013",
+      "ENV-014"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 1,
+     "free_sample_ids": [
+      "ENV-013"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ui",
+   "slug": "ui",
+   "title_en": "UI, HUD & Game Logos",
+   "title_ko": "UI · HUD · 로고",
+   "tagline_ko": "HUD 프레임·버튼·인벤토리·스킬프레임·게임 로고",
+   "description_ko": "9-slice로 자를 수 있는 프레임/버튼, HUD 목업, 게임 로고 워드마크.",
+   "icon": "layout-grid",
+   "color": "#f472b6",
+   "dataset_category": "ui_hud_logo",
+   "prompt_count": 10,
+   "free_sample_count": 2,
+   "subcategories": [
+    {
+     "id": "hud-frames",
+     "slug": "hud-frames",
+     "title_en": "HUD Frames",
+     "title_ko": "HUD · 체력/마나/스킬바 프레임",
+     "description_ko": "체력·마나·XP·미니맵·보스바",
+     "search_keywords": [
+      "hud",
+      "health bar",
+      "mana",
+      "HUD"
+     ],
+     "seed_prompt_ids": [
+      "UI-001",
+      "UI-008"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "buttons-controls",
+     "slug": "buttons-controls",
+     "title_en": "Buttons & Controls (9-slice)",
+     "title_ko": "버튼 · 컨트롤 (9-slice)",
+     "description_ko": "기본/눌림/비활성 상태 버튼",
+     "search_keywords": [
+      "button",
+      "9-slice",
+      "ui button",
+      "버튼"
+     ],
+     "seed_prompt_ids": [
+      "UI-002"
+     ],
+     "seed_count": 1,
+     "prompt_count": 1,
+     "free_sample_count": 1,
+     "free_sample_ids": [
+      "UI-002"
+     ]
+    },
+    {
+     "id": "inventory-shop-gacha",
+     "slug": "inventory-shop-gacha",
+     "title_en": "Inventory, Shop & Gacha",
+     "title_ko": "인벤토리 · 상점 · 가챠 카드",
+     "description_ko": "인벤토리 창, 상점/가챠 카드 프레임",
+     "search_keywords": [
+      "inventory",
+      "shop",
+      "gacha",
+      "card frame",
+      "인벤토리"
+     ],
+     "seed_prompt_ids": [
+      "UI-003",
+      "UI-010"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "dialog-menus-title",
+     "slug": "dialog-menus-title",
+     "title_en": "Dialogue, Menus & Title Screens",
+     "title_ko": "대화창 · 메뉴 · 타이틀 화면",
+     "description_ko": "대화창+초상화, 메인 메뉴 목업",
+     "search_keywords": [
+      "dialogue box",
+      "menu",
+      "title screen",
+      "대화창"
+     ],
+     "seed_prompt_ids": [
+      "UI-006",
+      "UI-007"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 1,
+     "free_sample_ids": [
+      "UI-007"
+     ]
+    },
+    {
+     "id": "game-logos",
+     "slug": "game-logos",
+     "title_en": "Game Logos & Wordmarks",
+     "title_ko": "게임 로고 · 워드마크",
+     "description_ko": "다크판타지·픽셀 로고",
+     "search_keywords": [
+      "logo",
+      "wordmark",
+      "title logo",
+      "로고"
+     ],
+     "seed_prompt_ids": [
+      "UI-005",
+      "UI-009"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "skillbar-icon-frames",
+     "slug": "skillbar-icon-frames",
+     "title_en": "Skill Bars, Icon Frames & Cooldowns",
+     "title_ko": "스킬바 · 아이콘 프레임 · 쿨타임",
+     "description_ko": "스킬 프레임/쿨타임 오버레이",
+     "search_keywords": [
+      "skill icon",
+      "cooldown",
+      "frame",
+      "스킬"
+     ],
+     "seed_prompt_ids": [
+      "UI-004"
+     ],
+     "seed_count": 1,
+     "prompt_count": 1,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    }
+   ]
+  },
+  {
+   "id": "textures-3d",
+   "slug": "textures-3d",
+   "title_en": "3D, Textures & Materials",
+   "title_ko": "3D · 텍스처 · 머티리얼",
+   "tagline_ko": "PBR 텍스처·로우폴리 프롭·모듈러 키트·3D 캐릭터",
+   "description_ko": "엔진에 바로 넣는 PBR 머티리얼, 로우폴리/모듈러/하드서피스 3D 에셋.",
+   "icon": "box",
+   "color": "#fb923c",
+   "dataset_category": "environment_tileset",
+   "prompt_count": 7,
+   "free_sample_count": 0,
+   "subcategories": [
+    {
+     "id": "pbr-materials",
+     "slug": "pbr-materials",
+     "title_en": "PBR Materials & Seamless Textures",
+     "title_ko": "PBR 머티리얼 · 심리스 텍스처",
+     "description_ko": "돌·나무·금속·젖은 자갈·눈·점토",
+     "search_keywords": [
+      "pbr",
+      "texture",
+      "seamless",
+      "material",
+      "텍스처"
+     ],
+     "seed_prompt_ids": [
+      "ENV-006",
+      "ENV-011"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "lowpoly-props",
+     "slug": "lowpoly-props",
+     "title_en": "Low-Poly Props",
+     "title_ko": "로우폴리 프롭 · 소품",
+     "description_ko": "상자·배럴·등불 등 소품",
+     "search_keywords": [
+      "lowpoly",
+      "prop",
+      "소품"
+     ],
+     "seed_prompt_ids": [],
+     "seed_count": 0,
+     "prompt_count": 0,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "modular-kits",
+     "slug": "modular-kits",
+     "title_en": "Modular Kits & Architecture",
+     "title_ko": "모듈러 키트 · 건축",
+     "description_ko": "벽·문·계단·지붕 연결 모듈",
+     "search_keywords": [
+      "modular kit",
+      "architecture",
+      "모듈러"
+     ],
+     "seed_prompt_ids": [
+      "ENV-005"
+     ],
+     "seed_count": 1,
+     "prompt_count": 1,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "3d-characters-rig",
+     "slug": "3d-characters-rig",
+     "title_en": "3D Characters & Rigs",
+     "title_ko": "3D 캐릭터 · 리그/턴어라운드",
+     "description_ko": "3D 캐릭터 턴어라운드/모델 시트",
+     "search_keywords": [
+      "3d character",
+      "rig",
+      "turnaround",
+      "3d 캐릭터"
+     ],
+     "seed_prompt_ids": [
+      "CHAR-016",
+      "CHAR-017"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "terrain-nature",
+     "slug": "terrain-nature",
+     "title_en": "Terrain & Nature",
+     "title_ko": "지형 · 자연 (바위·나무·타일)",
+     "description_ko": "지형 블록, 바위, 나무, 클리프",
+     "search_keywords": [
+      "terrain",
+      "rocks",
+      "trees",
+      "지형"
+     ],
+     "seed_prompt_ids": [
+      "ENV-010"
+     ],
+     "seed_count": 1,
+     "prompt_count": 1,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "hard-surface-scifi",
+     "slug": "hard-surface-scifi",
+     "title_en": "Hard Surface, Sci-Fi & Weapons",
+     "title_ko": "하드서피스 · SF · 무기 3D",
+     "description_ko": "SF 무기/모듈/기계 3D",
+     "search_keywords": [
+      "hard surface",
+      "sci-fi",
+      "robot",
+      "하드서피스"
+     ],
+     "seed_prompt_ids": [
+      "ITEM-008"
+     ],
+     "seed_count": 1,
+     "prompt_count": 1,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    }
+   ]
+  },
+  {
+   "id": "code",
+   "slug": "code",
+   "title_en": "Code, Engines & Shaders",
+   "title_ko": "코드 · 엔진 · 셰이더",
+   "tagline_ko": "Unity·Godot·Roblox Luau·Three.js·Phaser·셰이더",
+   "description_ko": "플레이 가능한 게임 전체 빌드, 시스템 구현, 셰이더 레시피까지 코드 프롬프트.",
+   "icon": "code",
+   "color": "#60a5fa",
+   "dataset_category": "game_code_shader",
+   "prompt_count": 12,
+   "free_sample_count": 0,
+   "subcategories": [
+    {
+     "id": "unity-unreal",
+     "slug": "unity-unreal",
+     "title_en": "Unity & Unreal",
+     "title_ko": "Unity · Unreal (C#/C++)",
+     "description_ko": "컨트롤러·셰이더그래프·컴포넌트",
+     "search_keywords": [
+      "unity",
+      "csharp",
+      "unreal",
+      "유니티"
+     ],
+     "seed_prompt_ids": [
+      "CODE-007",
+      "CODE-012"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "godot",
+     "slug": "godot",
+     "title_en": "Godot 4",
+     "title_ko": "Godot 4 (GDScript)",
+     "description_ko": "상태머신 AI·노드 기반 시스템",
+     "search_keywords": [
+      "godot",
+      "gdscript",
+      "고도"
+     ],
+     "seed_prompt_ids": [
+      "CODE-008"
+     ],
+     "seed_count": 1,
+     "prompt_count": 1,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "roblox-luau",
+     "slug": "roblox-luau",
+     "title_en": "Roblox & Luau",
+     "title_ko": "Roblox · Luau",
+     "description_ko": "DataStore·리더보드·RemoteEvent 보안",
+     "search_keywords": [
+      "roblox",
+      "luau",
+      "datastore",
+      "로블록스"
+     ],
+     "seed_prompt_ids": [
+      "CODE-009"
+     ],
+     "seed_count": 1,
+     "prompt_count": 1,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "threejs-web",
+     "slug": "threejs-web",
+     "title_en": "Three.js & WebGL",
+     "title_ko": "Three.js · WebGL",
+     "description_ko": "원프롬프트 게임·3D 시스템",
+     "search_keywords": [
+      "threejs",
+      "webgl",
+      "three.js"
+     ],
+     "seed_prompt_ids": [
+      "CODE-001",
+      "CODE-002",
+      "CODE-003",
+      "CODE-004",
+      "CODE-006",
+      "CODE-010"
+     ],
+     "seed_count": 6,
+     "prompt_count": 7,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "phaser-2d",
+     "slug": "phaser-2d",
+     "title_en": "Phaser & HTML5 2D",
+     "title_ko": "Phaser · HTML5 2D",
+     "description_ko": "모바일 조이스틱·2D 그리드 게임",
+     "search_keywords": [
+      "phaser",
+      "html5",
+      "2d game"
+     ],
+     "seed_prompt_ids": [
+      "CODE-011"
+     ],
+     "seed_count": 1,
+     "prompt_count": 1,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "shaders-postfx",
+     "slug": "shaders-postfx",
+     "title_en": "Shaders, Post-FX & VFX Code",
+     "title_ko": "셰이더 · 포스트프로세싱 · VFX",
+     "description_ko": "GLSL 소용돌이·디졸브·피격 플래시",
+     "search_keywords": [
+      "shader",
+      "glsl",
+      "postprocessing",
+      "셰이더"
+     ],
+     "seed_prompt_ids": [
+      "CODE-010",
+      "CODE-012"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    }
+   ]
+  },
+  {
+   "id": "design",
+   "slug": "design",
+   "title_en": "Game Design, Story & Balance",
+   "title_ko": "기획 · 스토리 · 밸런스",
+   "tagline_ko": "GDD·세계관·NPC 대사·퀘스트·경제·난이도·플레이테스트",
+   "description_ko": "LLM(Claude·GPT·Gemini)과 함께 쓰는 기획/서사/밸런스 프롬프트. 변수만 바꿔 재사용.",
+   "icon": "clipboard-list",
+   "color": "#c084fc",
+   "dataset_category": "design_narrative",
+   "prompt_count": 10,
+   "free_sample_count": 0,
+   "subcategories": [
+    {
+     "id": "gdd-coreloop",
+     "slug": "gdd-coreloop",
+     "title_en": "GDD & Core Loop",
+     "title_ko": "GDD · 코어 루프 · 스코프",
+     "description_ko": "원페이지 GDD, 2주 마일스톤",
+     "search_keywords": [
+      "gdd",
+      "core loop",
+      "게임 기획"
+     ],
+     "seed_prompt_ids": [
+      "DES-001"
+     ],
+     "seed_count": 1,
+     "prompt_count": 1,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "worldbuilding-lore",
+     "slug": "worldbuilding-lore",
+     "title_en": "Worldbuilding & Lore",
+     "title_ko": "세계관 · 로어 · 타임라인",
+     "description_ko": "팩션·지리·역사·고유명사",
+     "search_keywords": [
+      "worldbuilding",
+      "lore",
+      "세계관"
+     ],
+     "seed_prompt_ids": [
+      "DES-002"
+     ],
+     "seed_count": 1,
+     "prompt_count": 1,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "npc-dialogue",
+     "slug": "npc-dialogue",
+     "title_en": "NPC Dialogue & Voice Sheets",
+     "title_ko": "NPC 대사 · 성격 시트",
+     "description_ko": "말투 규칙·관계도·트리거별 대사",
+     "search_keywords": [
+      "npc",
+      "dialogue",
+      "대사"
+     ],
+     "seed_prompt_ids": [
+      "DES-003"
+     ],
+     "seed_count": 1,
+     "prompt_count": 1,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "quests-levels",
+     "slug": "quests-levels",
+     "title_en": "Quests & Level Design",
+     "title_ko": "퀘스트 · 레벨 설계",
+     "description_ko": "8단계 퀘스트 체인, 분기 보상",
+     "search_keywords": [
+      "quest",
+      "level design",
+      "퀘스트"
+     ],
+     "seed_prompt_ids": [
+      "DES-004",
+      "DES-007"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "economy-balance-loot",
+     "slug": "economy-balance-loot",
+     "title_en": "Economy, Balance & Loot Tables",
+     "title_ko": "경제 · 밸런스 · 드롭 테이블",
+     "description_ko": "골드 싱크/파운틴, 확률표, 보스 패턴",
+     "search_keywords": [
+      "economy",
+      "balance",
+      "loot table",
+      "밸런스"
+     ],
+     "seed_prompt_ids": [
+      "DES-005",
+      "DES-006",
+      "DES-008"
+     ],
+     "seed_count": 3,
+     "prompt_count": 3,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "playtest-liveops",
+     "slug": "playtest-liveops",
+     "title_en": "Playtesting, Onboarding & LiveOps",
+     "title_ko": "플레이테스트 · 온보딩 · 운영",
+     "description_ko": "튜토리얼 5분 스크립트, 피드백 티켓화",
+     "search_keywords": [
+      "playtest",
+      "onboarding",
+      "tutorial",
+      "플레이테스트"
+     ],
+     "seed_prompt_ids": [
+      "DES-009",
+      "DES-010"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    }
+   ]
+  },
+  {
+   "id": "audio",
+   "slug": "audio",
+   "title_en": "Audio, BGM & SFX",
+   "title_ko": "오디오 · BGM · SFX",
+   "tagline_ko": "Suno·Udio BGM 루프, ElevenLabs SFX/보이스",
+   "description_ko": "BPM·조성·악기·구조·루프 규칙을 명시한 오디오 프롬프트. 보이스는 TTS 연기 디렉션 포함.",
+   "icon": "music",
+   "color": "#fbbf24",
+   "dataset_category": "audio_bgm_sfx",
+   "prompt_count": 10,
+   "free_sample_count": 0,
+   "subcategories": [
+    {
+     "id": "bgm-loop-theme",
+     "slug": "bgm-loop-theme",
+     "title_en": "BGM Loops & Themes",
+     "title_ko": "BGM 루프 · 테마 (마을·스테이지)",
+     "description_ko": "마을·필드·칩튠·하이퍼캐주얼 루프",
+     "search_keywords": [
+      "bgm",
+      "loop",
+      "theme",
+      "배경음악"
+     ],
+     "seed_prompt_ids": [
+      "AUD-001",
+      "AUD-008",
+      "AUD-009"
+     ],
+     "seed_count": 3,
+     "prompt_count": 3,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "boss-battle-music",
+     "slug": "boss-battle-music",
+     "title_en": "Boss & Battle Music",
+     "title_ko": "보스 · 배틀 BGM",
+     "description_ko": "3페이즈 오케스트라·배틀 테마",
+     "search_keywords": [
+      "boss music",
+      "battle",
+      "orchestral",
+      "보스"
+     ],
+     "seed_prompt_ids": [
+      "AUD-002"
+     ],
+     "seed_count": 1,
+     "prompt_count": 1,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "combat-sfx",
+     "slug": "combat-sfx",
+     "title_en": "Combat & Skill SFX",
+     "title_ko": "전투 · 스킬 SFX",
+     "description_ko": "폭발·타격·날아가는 소리",
+     "search_keywords": [
+      "sfx",
+      "explosion",
+      "impact",
+      "효과음"
+     ],
+     "seed_prompt_ids": [
+      "AUD-004"
+     ],
+     "seed_count": 1,
+     "prompt_count": 1,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "ui-feedback-sfx",
+     "slug": "ui-feedback-sfx",
+     "title_en": "UI, Feedback SFX & Jingles",
+     "title_ko": "UI · 피드백 사운드 · 징글",
+     "description_ko": "호버/클릭/확정, 레벨업 스팅어",
+     "search_keywords": [
+      "ui sound",
+      "click",
+      "jingle",
+      "징글"
+     ],
+     "seed_prompt_ids": [
+      "AUD-005",
+      "AUD-006"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "ambience",
+     "slug": "ambience",
+     "title_en": "Ambience & Environment",
+     "title_ko": "앰비언스 · 환경음",
+     "description_ko": "던전·숲·비·바람 루프",
+     "search_keywords": [
+      "ambience",
+      "rain",
+      "forest",
+      "앰비언스"
+     ],
+     "seed_prompt_ids": [
+      "AUD-003",
+      "AUD-010"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "voice-tts",
+     "slug": "voice-tts",
+     "title_en": "Voice & TTS Lines",
+     "title_ko": "보이스 · TTS 대사",
+     "description_ko": "NPC 보이스 연기 디렉션",
+     "search_keywords": [
+      "voice",
+      "tts",
+      "npc voice",
+      "보이스"
+     ],
+     "seed_prompt_ids": [
+      "AUD-007"
+     ],
+     "seed_count": 1,
+     "prompt_count": 1,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    }
+   ]
+  },
+  {
+   "id": "marketing",
+   "slug": "marketing",
+   "title_en": "Store & Marketing Art",
+   "title_ko": "스토어 · 마케팅 아트",
+   "tagline_ko": "스팀 캡슐·스토어 스크린샷·앱 아이콘·썸네일·포스터",
+   "description_ko": "출시에 필요한 모든 공식 사이즈 아트워크를 규격·세이프 마진과 함께.",
+   "icon": "megaphone",
+   "color": "#f43f5e",
+   "dataset_category": "store_marketing",
+   "prompt_count": 10,
+   "free_sample_count": 1,
+   "subcategories": [
+    {
+     "id": "steam-capsule",
+     "slug": "steam-capsule",
+     "title_en": "Steam Capsules & Key Art",
+     "title_ko": "스팀 캡슐 · 키아트",
+     "description_ko": "헤더/버티컬 캡슐, 키아트",
+     "search_keywords": [
+      "steam capsule",
+      "key art",
+      "스팀"
+     ],
+     "seed_prompt_ids": [
+      "MKT-001",
+      "MKT-002"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "store-screenshots",
+     "slug": "store-screenshots",
+     "title_en": "Store Screenshots & Gameplay Shots",
+     "title_ko": "스토어 스크린샷 · 게임플레이 컷",
+     "description_ko": "16:9 게임플레이 5컷 세트",
+     "search_keywords": [
+      "screenshot",
+      "gameplay",
+      "스크린샷"
+     ],
+     "seed_prompt_ids": [
+      "MKT-003"
+     ],
+     "seed_count": 1,
+     "prompt_count": 1,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "mobile-app-icon",
+     "slug": "mobile-app-icon",
+     "title_en": "Mobile App Icons & Featured",
+     "title_ko": "모바일 앱 아이콘 · 피처드",
+     "description_ko": "512 아이콘, 1024x500 피처드",
+     "search_keywords": [
+      "app icon",
+      "featured graphic",
+      "앱 아이콘"
+     ],
+     "seed_prompt_ids": [
+      "MKT-004",
+      "MKT-005"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 1,
+     "free_sample_ids": [
+      "MKT-004"
+     ]
+    },
+    {
+     "id": "social-thumbnails",
+     "slug": "social-thumbnails",
+     "title_en": "YouTube & Shorts Thumbnails",
+     "title_ko": "유튜브 · 쇼츠/릴스 썸네일",
+     "description_ko": "1280x720, 9:16 세로 커버",
+     "search_keywords": [
+      "thumbnail",
+      "shorts",
+      "youtube",
+      "썸네일"
+     ],
+     "seed_prompt_ids": [
+      "MKT-006",
+      "MKT-007"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "itch-roblox-banner",
+     "slug": "itch-roblox-banner",
+     "title_en": "itch.io & Roblox Banners",
+     "title_ko": "itch.io · Roblox 배너/아이콘",
+     "description_ko": "630x500 커버, 512 Roblox 썸네일",
+     "search_keywords": [
+      "itch.io",
+      "roblox",
+      "banner",
+      "배너"
+     ],
+     "seed_prompt_ids": [
+      "MKT-008",
+      "MKT-009"
+     ],
+     "seed_count": 2,
+     "prompt_count": 2,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    },
+    {
+     "id": "trailer-poster",
+     "slug": "trailer-poster",
+     "title_en": "Trailers & Posters",
+     "title_ko": "트레일러 · 포스터",
+     "description_ko": "2:3 시네마틱 포스터/키아트",
+     "search_keywords": [
+      "poster",
+      "trailer",
+      "포스터"
+     ],
+     "seed_prompt_ids": [
+      "MKT-010"
+     ],
+     "seed_count": 1,
+     "prompt_count": 1,
+     "free_sample_count": 0,
+     "free_sample_ids": []
+    }
+   ]
+  }
+ ]
+}

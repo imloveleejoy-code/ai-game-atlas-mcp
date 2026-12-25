@@ -1,0 +1,21 @@
+{
+ "brand": "AI Game Atlas",
+ "service": "ai-game-atlas",
+ "built_at": "2026-12-25T04:56:10Z",
+ "sources": [
+  "projects/ai-game-atlas/data/catalog.json",
+  "projects/ai-game-atlas-research/prompts/game_prompt_examples_v2.json",
+  "projects/ai-game-atlas-research/prompts/taxonomy.json"
+ ],
+ "counts": {
+  "games": 258,
+  "resources": 64,
+  "prompts": 105,
+  "prompts_free_samples": 10,
+  "prompt_top_categories": 10,
+  "prompt_subcategories": 60
+ },
+ "verified_date": "2026-12-24",
+ "checkout_status": "coming_soon",
+ "paid_prompt_bodies_included": false
+}
