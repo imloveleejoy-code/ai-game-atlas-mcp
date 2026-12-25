@@ -1,0 +1,139 @@
+{
+ "status": "ok",
+ "tool": "search_ai_indie_games",
+ "query": "AI companion",
+ "filters": {
+  "platform": "Steam",
+  "pricing": null,
+  "year": null,
+  "limit": 3
+ },
+ "dataset": {
+  "total_games": 258,
+  "platform_counts": {
+   "Steam": 148,
+   "itch.io": 63,
+   "Browser": 20,
+   "YouTube": 5,
+   "Mobile": 12,
+   "Roblox": 10
+  },
+  "pricing_counts": {
+   "paid": 145,
+   "free": 77,
+   "freemium": 34,
+   "open_source": 2
+  },
+  "verified_date": "2026-12-24"
+ },
+ "total_matches": 7,
+ "returned": 3,
+ "loose_match": false,
+ "results": [
+  {
+   "id": "meeting-the-world-aira",
+   "title": "Meeting the World:AIRA",
+   "url": "https://store.steampowered.com/app/5135690/",
+   "platform": "Steam",
+   "pricing": "paid",
+   "year": 2026,
+   "developer": "Black and white seedlings",
+   "summary_en": "Feeling bored and need a chat? Fascinated by other cultures but can't communicate easily? Want an AI companion to help you out! AI disclosure: Meeting the World (Aira) uses generative AI to create conversations and optional synthesized speech during gameplay…",
+   "summary_ko": "문화 이야기를 나누는 AI 동반자 채팅 게임. 실시간 대화와 합성 음성을 생성형 AI가 만들고 일부 기능 선택도 AI가 돕는다.",
+   "best_for_en": "Playing a casual game where a live AI model writes the dialogue or world",
+   "best_for_ko": "AI가 실시간으로 대화·이야기를 만들어내는 캐주얼 게임을 해보고 싶을 때",
+   "ai_use_types": [
+    "AI-Live",
+    "AI-Voice"
+   ],
+   "ai_disclosure_excerpt": "Meeting the World (Aira) uses generative AI to create conversations and optional synthesized speech during gameplay…",
+   "disclosure_captured": true,
+   "tags": [
+    "Steam",
+    "AI-Disclosed",
+    "2026",
+    "Casual",
+    "AI-Live",
+    "AI-Voice",
+    "AI-Native"
+   ],
+   "steam_appid": 5135690,
+   "source_type": "game",
+   "featured": false,
+   "verified_date": "2026-12-24"
+  },
+  {
+   "id": "null-mere",
+   "title": "NULL",
+   "url": "https://store.steampowered.com/app/4983150/NULL/",
+   "platform": "Steam",
+   "pricing": "paid",
+   "year": 2026,
+   "developer": null,
+   "summary_en": "Alternate-reality game built around live conversations with Mere, an AI companion: an LLM writes her replies in real time and TTS speaks them. Talk or type through eight surreal chapters and choose whether to stay human or go digital. Released Sep 1, 2026 ($4.99).",
+   "summary_ko": "AI 컴패니언 'Mere'와의 실시간 대화를 중심으로 한 얼터너티브 리얼리티 게임. LLM이 매번 대사를 새로 쓰고 TTS가 음성으로 읽는다. 말하거나 타이핑하며 8개 초현실 챕터를 지나고, 인간으로 남을지 디지털이 될지 선택한다. 2026년 9월 1일 출시($4.99).",
+   "best_for_en": "Talking your way through a surreal story with an AI companion",
+   "best_for_ko": "AI 컴패니언과 대화하며 초현실적인 이야기를 풀어 갈 때",
+   "ai_use_types": [],
+   "ai_disclosure_excerpt": null,
+   "disclosure_captured": false,
+   "tags": [
+    "AI-Native",
+    "AI-Disclosed",
+    "AI Dialogue",
+    "Steam",
+    "2026"
+   ],
+   "steam_appid": 4983150,
+   "source_type": "game",
+   "featured": true,
+   "verified_date": "2026-12-24"
+  },
+  {
+   "id": "desktop-familiar",
+   "title": "Desktop Familiar",
+   "url": "https://store.steampowered.com/app/5550320/",
+   "platform": "Steam",
+   "pricing": "paid",
+   "year": 2026,
+   "developer": "Kungttaji",
+   "summary_en": "A 3D desktop companion who keeps herself busy without being told. She sips tea on your windows, hops between them, and sometimes floats down by parachute… AI disclosure: The character's voices are pre-generated with AI speech synthesis (Voice 1: GPT-SoVITS and Qwen3-TTS; Voice 2: ElevenLabs)…",
+   "summary_ko": "바탕화면을 떠다니는 3D 컴패니언. 캐릭터 음성을 GPT-SoVITS·Qwen3-TTS·ElevenLabs 합성 음성으로 만들었다.",
+   "best_for_en": "Checking a casual game that openly discloses AI-made art or assets",
+   "best_for_ko": "AI로 만든 아트·에셋을 공개 고지한 캐주얼 게임을 찾을 때",
+   "ai_use_types": [
+    "AI-Voice",
+    "AI-Music",
+    "AI-SFX",
+    "AI-Art",
+    "AI-Text",
+    "AI-3D"
+   ],
+   "ai_disclosure_excerpt": "The character's voices are pre-generated with AI speech synthesis (Voice 1: GPT-SoVITS and Qwen3-TTS; Voice 2: ElevenLabs)…",
+   "disclosure_captured": true,
+   "tags": [
+    "Steam",
+    "AI-Disclosed",
+    "2026",
+    "Casual",
+    "Indie",
+    "AI-Voice",
+    "AI-Music",
+    "AI-SFX",
+    "AI-Art",
+    "AI-Text",
+    "AI-3D"
+   ],
+   "steam_appid": 5550320,
+   "source_type": "game",
+   "featured": false,
+   "verified_date": "2026-12-24"
+  }
+ ],
+ "honest_notes": [
+  "258 verified AI-native or AI-disclosed indie games from the AI Game Atlas catalog (verified 2026-12-24). Every url is the live store/official link recorded in the catalog.",
+  "ai_disclosure_excerpt is the store page's own AI disclosure text where captured (230 of 258 games). disclosure_captured=false means no excerpt was recorded for that entry — it does not mean the game has no AI disclosure.",
+  "Ranking is deterministic keyword matching (title, tags, AI-use types, summary) — not an LLM judgement.",
+  "loose_match=true means no game matched every query word, so results matching any word are shown instead."
+ ]
+}

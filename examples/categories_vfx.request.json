@@ -1,0 +1,6 @@
+{
+ "tool": "list_prompt_categories",
+ "arguments": {
+  "top_category": "vfx"
+ }
+}

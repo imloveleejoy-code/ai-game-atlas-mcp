@@ -1,0 +1,9 @@
+{
+ "tool": "search_game_prompts",
+ "arguments": {
+  "query": "*",
+  "category": "vfx",
+  "free_only": true,
+  "limit": 10
+ }
+}

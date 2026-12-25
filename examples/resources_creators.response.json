@@ -1,0 +1,139 @@
+{
+ "status": "ok",
+ "tool": "get_build_resources",
+ "query": null,
+ "filters": {
+  "category": "creators",
+  "limit": 5
+ },
+ "dataset": {
+  "total_resources": 64,
+  "category_counts": {
+   "ai_platforms": 14,
+   "tools": 16,
+   "assets": 18,
+   "creators": 16
+  },
+  "verified_date": "2026-12-24"
+ },
+ "total_matches": 16,
+ "returned": 5,
+ "loose_match": false,
+ "results": [
+  {
+   "id": "blender-guru",
+   "title": "Blender Guru",
+   "url": "https://www.youtube.com/@BlenderGuru",
+   "category": "creators",
+   "category_name_en": "YouTube Creators",
+   "category_name_ko": "유튜브 크리에이터",
+   "summary_en": "Andrew Price's channel — home of the famous donut tutorial and the go-to Blender beginner-to-intermediate series.",
+   "summary_ko": "앤드루 프라이스의 채널. 유명한 도넛 입문 튜토리얼부터 중급 블렌더 강의까지 제공한다.",
+   "best_for_en": "Learning Blender from zero with the classic donut series",
+   "best_for_ko": "도넛 시리즈로 블렌더를 제로부터 배울 때",
+   "pricing": "free",
+   "tags": [
+    "Blender",
+    "3D",
+    "Lighting",
+    "Beginner"
+   ],
+   "source_type": "creator",
+   "featured": true,
+   "verified_date": "2026-12-24"
+  },
+  {
+   "id": "brackeys",
+   "title": "Brackeys",
+   "url": "https://www.youtube.com/@Brackeys",
+   "category": "creators",
+   "category_name_en": "YouTube Creators",
+   "category_name_ko": "유튜브 크리에이터",
+   "summary_en": "One of the most popular game-dev schools on YouTube — clear beginner-to-intermediate engine courses and project builds.",
+   "summary_ko": "유튜브에서 가장 사랑받는 게임 개발 학교 중 하나. 차분하고 명확하게 엔진 입문부터 중급 과정과 프로젝트 제작을 가르친다.",
+   "best_for_en": "First steps into making games with a friendly teacher",
+   "best_for_ko": "친절한 설명으로 게임 제작 첫발을 떼고 싶을 때",
+   "pricing": "free",
+   "tags": [
+    "Unity",
+    "C#",
+    "Beginner",
+    "Tutorials"
+   ],
+   "source_type": "creator",
+   "featured": true,
+   "verified_date": "2026-12-24"
+  },
+  {
+   "id": "gmtk",
+   "title": "Game Maker's Toolkit (GMTK)",
+   "url": "https://www.youtube.com/@GMTK",
+   "category": "creators",
+   "category_name_en": "YouTube Creators",
+   "category_name_ko": "유튜브 크리에이터",
+   "summary_en": "Deep video essays on game design — why mechanics feel good, level design, accessibility — plus the annual GMTK Game Jam.",
+   "summary_ko": "게임 디자인 심층 영상 에세이. 메커니즘이 왜 재밌는지, 레벨 디자인, 접근성, 그리고 매년 열리는 GMTK 게임 잼까지 다룬다.",
+   "best_for_en": "Understanding design craft before you build your own",
+   "best_for_ko": "내 게임을 만들기 전에 디자인 감각을 기르고 싶을 때",
+   "pricing": "free",
+   "tags": [
+    "Game Design",
+    "Analysis",
+    "Indie",
+    "Game Jam"
+   ],
+   "source_type": "creator",
+   "featured": true,
+   "verified_date": "2026-12-24"
+  },
+  {
+   "id": "gdquest",
+   "title": "GDQuest",
+   "url": "https://www.youtube.com/@Gdquest",
+   "category": "creators",
+   "category_name_en": "YouTube Creators",
+   "category_name_ko": "유튜브 크리에이터",
+   "summary_en": "The biggest Godot-focused channel: structured 2D/3D tutorials, shaders and open-source example projects.",
+   "summary_ko": "고닷에 집중하는 대표 채널. 체계적인 2D·3D 튜토리얼, 셰이더, 오픈소스 예제 프로젝트를 제공한다.",
+   "best_for_en": "Learning Godot properly from beginner to advanced",
+   "best_for_ko": "고닷을 초급부터 고급까지 제대로 배울 때",
+   "pricing": "free",
+   "tags": [
+    "Godot",
+    "GDScript",
+    "2D",
+    "3D"
+   ],
+   "source_type": "creator",
+   "featured": true,
+   "verified_date": "2026-12-24"
+  },
+  {
+   "id": "acerola",
+   "title": "Acerola",
+   "url": "https://www.youtube.com/@Acerola_t",
+   "category": "creators",
+   "category_name_en": "YouTube Creators",
+   "category_name_ko": "유튜브 크리에이터",
+   "summary_en": "Graphics-programming deep dives: shaders, retro effects and post-processing analysis, often in Unity.",
+   "summary_ko": "셰이더, 레트로 효과, 포스트프로세싱 분석 등 그래픽스 프로그래밍을 깊이 파는 채널. 주로 유니티를 쓴다.",
+   "best_for_en": "Making your game look distinct with custom shaders",
+   "best_for_ko": "커스텀 셰이더로 게임 비주얼을 차별화하고 싶을 때",
+   "pricing": "free",
+   "tags": [
+    "Shaders",
+    "Unity",
+    "Graphics",
+    "VFX"
+   ],
+   "source_type": "creator",
+   "featured": false,
+   "verified_date": "2026-12-24"
+  }
+ ],
+ "honest_notes": [
+  "Build Your Own shelf: 64 resources across ai_platforms (14), tools (16), assets (18) and creators (16) from the AI Game Atlas catalog.",
+  "Every url is the live link recorded in the catalog (verified 2026-12-24).",
+  "Ranking is deterministic keyword matching — not an LLM judgement."
+ ]
+}

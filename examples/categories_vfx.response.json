@@ -1,0 +1,150 @@
+{
+ "status": "ok",
+ "tool": "list_prompt_categories",
+ "top_category": "vfx",
+ "matched_subcategory": null,
+ "total_top_categories": 10,
+ "total_subcategories": 60,
+ "total_prompts": 105,
+ "free_samples": 10,
+ "returned_top_categories": 1,
+ "cross_tagged_prompts": 4,
+ "checkout_status": "coming_soon",
+ "top_categories": [
+  {
+   "id": "vfx",
+   "slug": "vfx",
+   "title_en": "VFX & Skill Effects",
+   "title_ko": "VFX · 스킬 이펙트",
+   "tagline_ko": "스킬·폭발·힐·버프·소환 이펙트를 게임 에셋 레퍼런스로",
+   "description_ko": "정사각 중앙 구도, 단색 배경, no-text/no-character 네거티브 규칙이 표준. 스프라이트·파티클·셰이더 레퍼런스로 바로 사용.",
+   "icon": "sparkles",
+   "color": "#22d3ee",
+   "dataset_category": "vfx_skill_effect",
+   "prompt_count": 12,
+   "free_sample_count": 2,
+   "subcategories": [
+    {
+     "id": "skill-impact",
+     "slug": "skill-impact",
+     "title_en": "Skill Impact & Explosion",
+     "title_ko": "스킬 임팩트 · 폭발",
+     "description_ko": "한 방의 타격감을 주는 원형/방사형 폭발 이펙트",
+     "search_keywords": [
+      "skill effect",
+      "impact",
+      "explosion",
+      "스킬 이펙트",
+      "폭발"
+     ],
+     "prompt_count": 3,
+     "free_sample_count": 2,
+     "free_sample_ids": [
+      "VFX-001",
+      "VFX-002"
+     ],
+     "seed_prompt_ids_count": 2
+    },
+    {
+     "id": "elemental-vfx",
+     "slug": "elemental-vfx",
+     "title_en": "Elemental VFX",
+     "title_ko": "원소 이펙트 (화염·냉기·번개·독)",
+     "description_ko": "원소별 색·형태 규칙을 고정한 이펙트",
+     "search_keywords": [
+      "fire",
+      "ice",
+      "lightning",
+      "poison",
+      "원소"
+     ],
+     "prompt_count": 4,
+     "free_sample_count": 1,
+     "free_sample_ids": [
+      "VFX-002"
+     ],
+     "seed_prompt_ids_count": 4
+    },
+    {
+     "id": "heal-buff-shield",
+     "slug": "heal-buff-shield",
+     "title_en": "Heal, Buff & Shield",
+     "title_ko": "힐 · 버프 · 실드",
+     "description_ko": "회복 오라·강화 룬·보호막 이펙트",
+     "search_keywords": [
+      "heal",
+      "buff",
+      "shield",
+      "aura",
+      "힐"
+     ],
+     "prompt_count": 2,
+     "free_sample_count": 0,
+     "free_sample_ids": [],
+     "seed_prompt_ids_count": 2
+    },
+    {
+     "id": "slash-projectile-trail",
+     "slug": "slash-projectile-trail",
+     "title_en": "Slash, Projectile & Trails",
+     "title_ko": "참격 · 투사체 · 궤적",
+     "description_ko": "베기 아크, 대시 잔상, 비행 궤적",
+     "search_keywords": [
+      "slash",
+      "projectile",
+      "trail",
+      "dash",
+      "참격"
+     ],
+     "prompt_count": 2,
+     "free_sample_count": 0,
+     "free_sample_ids": [],
+     "seed_prompt_ids_count": 2
+    },
+    {
+     "id": "summon-portal-rune",
+     "slug": "summon-portal-rune",
+     "title_en": "Summon, Portal & Rune Circles",
+     "title_ko": "소환 · 포탈 · 마법진",
+     "description_ko": "바닥 마법진·포탈·소환 룬",
+     "search_keywords": [
+      "summon",
+      "portal",
+      "magic circle",
+      "rune",
+      "마법진"
+     ],
+     "prompt_count": 1,
+     "free_sample_count": 0,
+     "free_sample_ids": [],
+     "seed_prompt_ids_count": 1
+    },
+    {
+     "id": "ambient-particles-weather",
+     "slug": "ambient-particles-weather",
+     "title_en": "Ambient Particles & Weather",
+     "title_ko": "환경 파티클 · 날씨",
+     "description_ko": "불씨·눈·재·비·안개 오버레이",
+     "search_keywords": [
+      "particles",
+      "weather",
+      "rain",
+      "snow",
+      "fog",
+      "파티클"
+     ],
+     "prompt_count": 1,
+     "free_sample_count": 0,
+     "free_sample_ids": [],
+     "seed_prompt_ids_count": 1
+    }
+   ]
+  }
+ ],
+ "honest_notes": [
+  "10 top categories x 6 subcategories = 60 categories (prompt taxonomy v1.0, 2026-12-24).",
+  "prompt_count counts taxonomy-tagged prompts; 4 prompts are cross-tagged in two top categories, so top-category counts add up to slightly more than 105.",
+  "free_sample_count / free_sample_ids show which prompts have a full free prompt body available via search_game_prompts.",
+  "Paid prompts are Coming soon — this server has no checkout or purchase link."
+ ]
+}

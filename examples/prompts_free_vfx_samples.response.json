@@ -1,0 +1,174 @@
+{
+ "status": "ok",
+ "tool": "search_game_prompts",
+ "query": null,
+ "filters": {
+  "category": {
+   "kind": "top",
+   "id": "vfx"
+  },
+  "model": null,
+  "art_style": null,
+  "free_only": true,
+  "limit": 10
+ },
+ "dataset": {
+  "total_prompts": 105,
+  "free_samples": 10,
+  "paid_prompts": 95,
+  "checkout_status": "coming_soon",
+  "paid_prompt_bodies_included": false,
+  "verified_date": "2026-12-24"
+ },
+ "total_matches": 2,
+ "returned": 2,
+ "loose_match": false,
+ "results": [
+  {
+   "id": "VFX-001",
+   "title_en": "Skill Effect — Cyan Vortex Impact",
+   "title_ko": "스킬 이펙트 — 청백 소용돌이 임팩트 (조이 레퍼런스 업그레이드)",
+   "status": "free_sample",
+   "free_sample": true,
+   "category": {
+    "top": "vfx",
+    "top_title_en": "VFX & Skill Effects",
+    "top_title_ko": "VFX · 스킬 이펙트",
+    "sub": "skill-impact",
+    "sub_title_en": "Skill Impact & Explosion",
+    "sub_title_ko": "스킬 임팩트 · 폭발",
+    "dataset_category": "vfx_skill_effect"
+   },
+   "prompt_en": "Square game VFX reference card showing one dramatic circular combat skill impact: [EFFECT_SUBJECT: electric-cyan energy arcs spiral inward into a white-hot central burst], layered with sharp radial streaks, glowing particles, and a thin arcane rune ring made of simple geometric shapes. [BACKGROUND: Deep midnight-navy background (#060B1F)] so the glow reads clearly; perfectly centered, symmetrical, clean edges, hard readable silhouette suitable as an asset reference for a 2D or 3D skill effect. [STYLE: Dynamic but clean VFX concept art], high contrast, no motion-blur smear. No readable text, no logo, no watermark, no character, no weapon, no interface, no frame.",
+   "negative_rules": [
+    "text",
+    "readable letters",
+    "logo",
+    "watermark",
+    "character",
+    "weapon",
+    "interface",
+    "frame",
+    "blurry",
+    "low contrast"
+   ],
+   "variables": [
+    "BACKGROUND",
+    "EFFECT_SUBJECT",
+    "STYLE"
+   ],
+   "target_models": [
+    "GPT Image 2",
+    "Midjourney v7",
+    "Nano Banana Pro",
+    "Flux 2"
+   ],
+   "model_groups": [
+    "gpt-image-2",
+    "midjourney",
+    "nano-banana",
+    "flux"
+   ],
+   "art_style": "stylized_3d",
+   "media_type": "image",
+   "modality": "image",
+   "aspect_ratio": "1:1",
+   "suggested_resolution": "1024x1024",
+   "engine_hint": [
+    "Unity",
+    "Godot",
+    "Unreal",
+    "Web"
+   ],
+   "tags": [
+    "skill",
+    "impact",
+    "vortex",
+    "cyan",
+    "rune-ring",
+    "square"
+   ],
+   "license_note": "Original template — 자사 판매·상업 이용 100% 가능 (Carat 원문 미복제)",
+   "commercial_use": "allowed — 자사 오리지널, 100% 상업 판매 가능",
+   "source_type": "original_template",
+   "prompt_words": 98,
+   "prompt_chars": 669,
+   "verified_date": "2026-12-24"
+  },
+  {
+   "id": "VFX-002",
+   "title_en": "Fireball Impact Explosion",
+   "title_ko": "화염 폭발 — 파이어볼 임팩트",
+   "status": "free_sample",
+   "free_sample": true,
+   "category": {
+    "top": "vfx",
+    "top_title_en": "VFX & Skill Effects",
+    "top_title_ko": "VFX · 스킬 이펙트",
+    "sub": "skill-impact",
+    "sub_title_en": "Skill Impact & Explosion",
+    "sub_title_ko": "스킬 임팩트 · 폭발",
+    "dataset_category": "vfx_skill_effect"
+   },
+   "prompt_en": "Square game visual-effects reference showing one explosive fireball impact: [EFFECT_SUBJECT: a white-orange core bursting outward into curling flame tongues], a shockwave ring, and scattered embers and smoke wisps. [PALETTE: Intense orange-to-crimson gradient with bright yellow highlights], [BACKGROUND: dark charcoal background (#14100E)], centered composition with clean radiating edges, readable silhouette for a 2D sprite or 3D particle reference. [STYLE: Stylized hand-painted VFX concept art], crisp shapes, no photographic lens blur. No text, no logo, no watermark, no character, no weapon, no interface, no border.",
+   "negative_rules": [
+    "text",
+    "logo",
+    "watermark",
+    "character",
+    "weapon",
+    "UI",
+    "border",
+    "photo blur",
+    "cluttered background"
+   ],
+   "variables": [
+    "BACKGROUND",
+    "EFFECT_SUBJECT",
+    "PALETTE",
+    "STYLE"
+   ],
+   "target_models": [
+    "GPT Image 2",
+    "Midjourney v7",
+    "Flux 2",
+    "Nano Banana Pro"
+   ],
+   "model_groups": [
+    "gpt-image-2",
+    "midjourney",
+    "flux",
+    "nano-banana"
+   ],
+   "art_style": "stylized_3d",
+   "media_type": "image",
+   "modality": "image",
+   "aspect_ratio": "1:1",
+   "suggested_resolution": "1024x1024",
+   "engine_hint": [
+    "Unity",
+    "Godot",
+    "Unreal"
+   ],
+   "tags": [
+    "fire",
+    "explosion",
+    "impact",
+    "ember",
+    "shockwave"
+   ],
+   "license_note": "Original template — 자사 판매·상업 이용 가능",
+   "commercial_use": "allowed — 자사 오리지널, 100% 상업 판매 가능",
+   "source_type": "original_template",
+   "prompt_words": 83,
+   "prompt_chars": 623,
+   "verified_date": "2026-12-24"
+  }
+ ],
+ "honest_notes": [
+  "Free-sample prompts (free_sample=true) return the full English prompt, negative rules and variables — 100% original templates from AI Game Atlas.",
+  "Paid prompts return a 2-line preview and the listed price only. Checkout is Coming soon — there is no purchase link in this response.",
+  "105 prompts are original templates (no paid third-party prompt bodies were copied); paid prompt bodies are not included in this free MCP server.",
+  "loose_match=true means no prompt matched every query word, so results matching any word are shown instead."
+ ]
+}

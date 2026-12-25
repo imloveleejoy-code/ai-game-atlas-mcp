@@ -1,0 +1,99 @@
+{
+ "status": "ok",
+ "tool": "search_game_prompts",
+ "query": "frost nova",
+ "filters": {
+  "category": null,
+  "model": null,
+  "art_style": null,
+  "free_only": false,
+  "limit": 3
+ },
+ "dataset": {
+  "total_prompts": 105,
+  "free_samples": 10,
+  "paid_prompts": 95,
+  "checkout_status": "coming_soon",
+  "paid_prompt_bodies_included": false,
+  "verified_date": "2026-12-24"
+ },
+ "total_matches": 1,
+ "returned": 1,
+ "loose_match": false,
+ "results": [
+  {
+   "id": "VFX-003",
+   "title_en": "Frost Nova Burst",
+   "title_ko": "냉기 폭발 — 프로스트 노바",
+   "status": "Coming soon",
+   "free_sample": false,
+   "category": {
+    "top": "vfx",
+    "top_title_en": "VFX & Skill Effects",
+    "top_title_ko": "VFX · 스킬 이펙트",
+    "sub": "elemental-vfx",
+    "sub_title_en": "Elemental VFX",
+    "sub_title_ko": "원소 이펙트 (화염·냉기·번개·독)",
+    "dataset_category": "vfx_skill_effect"
+   },
+   "preview_lines": [
+    "Square game VFX reference of a frost nova: [EFFECT_SUBJECT: a ring of jagged ice shards erupting from a glowing pale-blue center], crisp",
+    "snowflake lattice patterns, cold mist, and diamond-dust sparkles around the rim…"
+   ],
+   "preview_note": "2-line preview only — the full prompt body is not included in this free MCP server.",
+   "purchase_status": "coming_soon",
+   "price": {
+    "currency": "USD",
+    "single_usd": 3.99,
+    "pack": {
+     "id": "pack_vfx_starter",
+     "title_en": "VFX Starter Pack (12 prompts)",
+     "title_ko": "VFX 스타터 팩 (12종)",
+     "price_usd": 14.99
+    },
+    "mega_bundle_usd": 39.99
+   },
+   "target_models": [
+    "GPT Image 2",
+    "Midjourney v7",
+    "Flux 2",
+    "Nano Banana Pro"
+   ],
+   "model_groups": [
+    "gpt-image-2",
+    "midjourney",
+    "flux",
+    "nano-banana"
+   ],
+   "art_style": "stylized_3d",
+   "media_type": "image",
+   "modality": "image",
+   "aspect_ratio": "1:1",
+   "suggested_resolution": "1024x1024",
+   "engine_hint": [
+    "Unity",
+    "Godot",
+    "Unreal"
+   ],
+   "tags": [
+    "ice",
+    "frost",
+    "nova",
+    "shards",
+    "ring"
+   ],
+   "license_note": "Original template — 자사 판매·상업 이용 가능",
+   "commercial_use": "allowed — 자사 오리지널, 100% 상업 판매 가능",
+   "source_type": "original_template",
+   "prompt_words": 76,
+   "prompt_chars": 532,
+   "verified_date": "2026-12-24"
+  }
+ ],
+ "honest_notes": [
+  "Free-sample prompts (free_sample=true) return the full English prompt, negative rules and variables — 100% original templates from AI Game Atlas.",
+  "Paid prompts return a 2-line preview and the listed price only. Checkout is Coming soon — there is no purchase link in this response.",
+  "105 prompts are original templates (no paid third-party prompt bodies were copied); paid prompt bodies are not included in this free MCP server.",
+  "loose_match=true means no prompt matched every query word, so results matching any word are shown instead."
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "tool": "search_ai_indie_games",
+ "arguments": {
+  "query": "AI companion",
+  "platform": "Steam",
+  "limit": 3
+ }
+}

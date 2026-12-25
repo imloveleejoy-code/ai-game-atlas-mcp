@@ -1,0 +1,7 @@
+{
+ "tool": "search_game_prompts",
+ "arguments": {
+  "query": "frost nova",
+  "limit": 3
+ }
+}
