@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+tests/
+examples/
+scripts/
+deploy-evidence/
+deploy-screenshots/
+test-results.txt
+README.md
+CONNECT_GPT.md
+DEPLOY_STATUS.md
+server.json
+llms.txt
+server-card.json
+.git/
+.dockerignore
