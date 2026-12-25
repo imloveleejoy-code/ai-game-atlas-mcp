@@ -1,6 +1,6 @@
-# AI Game Atlas MCP (ai-game-atlas)
+# PlayForge — AI Game Atlas MCP (ai-game-atlas)
 
-Free, deterministic, read-only data for AI-made indie games and game-development prompts — for ChatGPT, Claude, Cursor, Gemini CLI and any MCP client. 322 verified catalog links (258 AI indie games + 64 Build Your Own resources) and 105 original game prompts across 10 top x 6 sub = 60 categories. Python stdlib only; no LLM, no external API calls, no network. No personal data is collected or stored.
+PlayForge (planned site: https://imloveleejoy-code.github.io/playforge/) — free, deterministic, read-only data for AI-made indie games and game-development prompts — for ChatGPT, Claude, Cursor, Gemini CLI and any MCP client. 322 verified catalog links (258 AI indie games + 64 Build Your Own resources) and 105 original game prompts across 10 top x 6 sub = 60 categories. Python stdlib only; no LLM, no external API calls, no network. No personal data is collected or stored.
 
 ## Endpoints
 - MCP (Streamable HTTP, JSON-RPC 2.0, stateless): POST /mcp
@@ -66,5 +66,6 @@ curl -s -X POST https://ai-game-atlas-mcp.onrender.com/api/search_game_prompts -
 curl -s "https://ai-game-atlas-mcp.onrender.com/api/list_prompt_categories?top_category=vfx"
 
 ## Links
+- PlayForge (planned site): https://imloveleejoy-code.github.io/playforge/
 - GitHub: https://github.com/imloveleejoy-code/ai-game-atlas-mcp
 - MCPlix Tool Hub: https://imloveleejoy-code.github.io/joyleestudio-tools/

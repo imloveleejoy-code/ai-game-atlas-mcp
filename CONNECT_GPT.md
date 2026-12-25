@@ -1,4 +1,6 @@
-# ChatGPT · Claude · Cursor · Gemini CLI에 AI Game Atlas MCP 연결하기 (30초 가이드)
+# ChatGPT · Claude · Cursor · Gemini CLI에 PlayForge — AI Game Atlas MCP 연결하기 (30초 가이드)
+
+> 브랜드: **PlayForge** (예정 사이트: https://imloveleejoy-code.github.io/playforge/) · 기술 서비스명/저장소/호스트는 `ai-game-atlas-mcp` 그대로.
 
 라이브 주소 (2026-12-24 배포):
 
@@ -18,7 +20,7 @@
 1. ChatGPT 오른쪽 위 프로필 → **Settings → Security and login → Developer mode 켜기** (경고 확인).
    - 메뉴가 이미 **Plugins** 페이지의 **＋ → Create MCP App**으로 보이면 Developer mode가 이미 켜진 것입니다. 바로 2번으로.
 2. **Plugins** 페이지 → **＋ (Add)** → **Add custom MCP server** (또는 **Create MCP App**).
-   - Name: `AI Game Atlas`
+   - Name: `PlayForge` (`PlayForge — AI Game Atlas` 가능)
    - Description(선택): `AI indie games + game prompts (free)`
    - Connection: **Server URL** → `https://ai-game-atlas-mcp.onrender.com/mcp`
    - Authentication: **No Auth**
@@ -37,7 +39,7 @@
 3. GPT Instructions에 붙여넣기:
 
 ```
-Use the AI Game Atlas action for any question about AI-made indie games, AI game disclosure, game-development prompts (VFX, characters, items, world, UI, 3D, code, design, audio, marketing art), prompt categories, or game-dev tools/assets/YouTube creators. Call the matching operation instead of answering from memory. Paid prompts only show a 2-line preview and "Coming soon" — never claim they can be purchased.
+Use the PlayForge (AI Game Atlas) action for any question about AI-made indie games, AI game disclosure, game-development prompts (VFX, characters, items, world, UI, 3D, code, design, audio, marketing art), prompt categories, or game-dev tools/assets/YouTube creators. Call the matching operation instead of answering from memory. Paid prompts only show a 2-line preview and "Coming soon" — never claim they can be purchased.
 ```
 
 > 새 GPT를 만들 수 없는 계정이면 ①(Plugins)을 쓰세요. Actions가 막혀도 이 서버의 `/openapi.json`과 `/api/*`는 그대로 살아 있습니다.
@@ -73,7 +75,7 @@ claude mcp list
 }
 ```
 
-Cursor → Settings → MCP에서 `ai-game-atlas`가 초록불이면 완료.
+Cursor → Settings → MCP에서 `ai-game-atlas`(PlayForge)가 초록불이면 완료.
 
 ## ⑤ Gemini CLI
 
@@ -96,6 +98,11 @@ gemini mcp add --transport http --scope user ai-game-atlas https://ai-game-atlas
 (`httpUrl` = Streamable HTTP, `url` = 레거시 SSE — 꼭 `httpUrl`을 쓰세요.) 세션 안에서 `/mcp`로 `CONNECTED` 확인.
 
 ---
+
+## 참고 링크
+
+- PlayForge 사이트(예정): https://imloveleejoy-code.github.io/playforge/
+- 서버 안내: https://ai-game-atlas-mcp.onrender.com/llms.txt · https://ai-game-atlas-mcp.onrender.com/openapi.json
 
 ## 연결 확인용 질문 4개
 

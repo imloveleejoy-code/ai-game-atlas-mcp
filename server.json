@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.imloveleejoy-code/ai-game-atlas",
-  "title": "AI Game Atlas",
-  "description": "AI indie games (258) + original game prompts (105) + prompt categories (60) + Build Your Own resources (64).",
+  "title": "PlayForge — AI Game Atlas",
+  "description": "PlayForge: AI indie games (258) + original game prompts (105) + prompt categories (60) + Build Your Own resources (64).",
   "version": "1.0.0",
-  "websiteUrl": "https://github.com/imloveleejoy-code/ai-game-atlas-mcp",
+  "websiteUrl": "https://imloveleejoy-code.github.io/playforge/",
   "remotes": [
     {
       "type": "streamable-http",

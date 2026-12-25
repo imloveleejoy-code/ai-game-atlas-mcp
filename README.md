@@ -1,6 +1,6 @@
-# AI Game Atlas MCP
+# PlayForge — AI Game Atlas MCP
 
-> AI가 만든 인디게임 258개 + 게임 제작 오리지널 프롬프트 105종(무료 샘플 10 · 유료 95) + 60개 프롬프트 카테고리 + Build Your Own 리소스 64개를 **ChatGPT · Claude · Cursor · Gemini CLI**에 연결해 바로 검색하는 무료 MCP 서버.
+> **PlayForge** (예정 사이트: https://imloveleejoy-code.github.io/playforge/)의 AI 인디게임·게임 프롬프트 MCP. AI가 만든 인디게임 258개 + 게임 제작 오리지널 프롬프트 105종(무료 샘플 10 · 유료 95) + 60개 프롬프트 카테고리 + Build Your Own 리소스 64개를 **ChatGPT · Claude · Cursor · Gemini CLI**에 연결해 바로 검색하는 무료 MCP 서버.
 > Python **stdlib only** · 네트워크 호출 0 · LLM 0 · 결정론 · **$0** (Render Free) · 인증 없음 · 개인정보 0.
 
 **정직한 상태 (2026-12-24):** 로컬 테스트 **75/75 PASS**, `$0` 지출, 유료 플랜·결제 링크 없음(`UPGRADE_MODE=off`). 무료 **20 tool calls / client key / UTC day**, 인증·API 키 없음. 낯선 사용자 사용 수는 아직 집계 전입니다.
@@ -116,5 +116,6 @@ python3 server.py --write-static              # llms.txt + server-card.json 스�
 
 ## Links
 
+- PlayForge (예정 사이트): https://imloveleejoy-code.github.io/playforge/
 - GitHub: https://github.com/imloveleejoy-code/ai-game-atlas-mcp
 - MCPlix Tool Hub: https://imloveleejoy-code.github.io/joyleestudio-tools/

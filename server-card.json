@@ -1,9 +1,10 @@
 {
  "name": "ai-game-atlas",
- "title": "AI Game Atlas MCP",
+ "brand": "PlayForge",
+ "title": "PlayForge — AI Game Atlas MCP",
  "version": "1.0.0",
  "agent_v": "1.1",
- "description": "Free, deterministic data for AI-made indie games and game-development prompts: 258 verified AI indie games (with the store's own AI disclosure excerpt), 105 original game prompts (10 free full samples; paid prompts show a 2-line preview and 'Coming soon' price only), 60 prompt categories and 64 Build Your Own platforms, toolkits, assets and creators.",
+ "description": "PlayForge — free, deterministic data for AI-made indie games and game-development prompts: 258 verified AI indie games (with the store's own AI disclosure excerpt), 105 original game prompts (10 free full samples; paid prompts show a 2-line preview and 'Coming soon' price only), 60 prompt categories and 64 Build Your Own platforms, toolkits, assets and creators.",
  "transport": "streamable-http",
  "endpoint": "/mcp",
  "auth": "none",
@@ -130,6 +131,8 @@
   "applies_to": "POST /mcp tools/call and /api/* only"
  },
  "links": {
+  "website": "https://imloveleejoy-code.github.io/playforge/",
+  "website_note": "PlayForge site is planned (not live yet).",
   "github": "https://github.com/imloveleejoy-code/ai-game-atlas-mcp",
   "tool_hub": "https://imloveleejoy-code.github.io/joyleestudio-tools/"
  }

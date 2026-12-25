@@ -57,11 +57,16 @@ RATE_LIMIT_JSONRPC_CODE = -32029
 QUOTA_JSONRPC_CODE = -32030
 TOOL_HUB_URL = "https://imloveleejoy-code.github.io/joyleestudio-tools/"
 REPO_URL = "https://github.com/imloveleejoy-code/ai-game-atlas-mcp"
+# Display brand (final brand name decided by Joy, 2026-12-24). The technical service name,
+# repo name and onrender host stay ai-game-atlas-mcp per the deployment brief.
+BRAND = "PlayForge"
+BRAND_FULL = "PlayForge — AI Game Atlas MCP"
+SITE_URL = "https://imloveleejoy-code.github.io/playforge/"
 
 TOOL_NAMES = list(atlas.TOOL_NAMES)
 
 _INSTRUCTIONS = (
-    "AI Game Atlas MCP — free, read-only, deterministic data for AI-made indie games and "
+    "PlayForge — AI Game Atlas MCP — free, read-only, deterministic data for AI-made indie games and "
     "game-development prompts. Tools: search_ai_indie_games (258 verified AI indie games across "
     "Steam, itch.io, Mobile, Roblox, Browser and YouTube, with the store's own AI disclosure excerpt "
     "and verified link), search_game_prompts (105 original game prompts: 10 free samples return the "
@@ -579,9 +584,9 @@ TOOL_BY_NAME = {t["name"]: t for t in TOOLS}
 def build_llms_txt(cfg: Config) -> str:
     free = build_free_plan(cfg)
     ds = atlas.dataset_summary()
-    return f"""# AI Game Atlas MCP ({SERVICE_NAME})
+    return f"""# PlayForge — AI Game Atlas MCP ({SERVICE_NAME})
 
-Free, deterministic, read-only data for AI-made indie games and game-development prompts — for ChatGPT, Claude, Cursor, Gemini CLI and any MCP client. 322 verified catalog links (258 AI indie games + 64 Build Your Own resources) and 105 original game prompts across 10 top x 6 sub = 60 categories. Python stdlib only; no LLM, no external API calls, no network. No personal data is collected or stored.
+PlayForge (planned site: {SITE_URL}) — free, deterministic, read-only data for AI-made indie games and game-development prompts — for ChatGPT, Claude, Cursor, Gemini CLI and any MCP client. 322 verified catalog links (258 AI indie games + 64 Build Your Own resources) and 105 original game prompts across 10 top x 6 sub = 60 categories. Python stdlib only; no LLM, no external API calls, no network. No personal data is collected or stored.
 
 ## Endpoints
 - MCP (Streamable HTTP, JSON-RPC 2.0, stateless): POST /mcp
@@ -647,6 +652,7 @@ curl -s -X POST https://ai-game-atlas-mcp.onrender.com/api/search_game_prompts -
 curl -s "https://ai-game-atlas-mcp.onrender.com/api/list_prompt_categories?top_category=vfx"
 
 ## Links
+- PlayForge (planned site): {SITE_URL}
 - GitHub: {REPO_URL}
 - MCPlix Tool Hub: {TOOL_HUB_URL}
 """
@@ -656,11 +662,12 @@ def build_server_card(cfg: Config) -> dict:
     free = build_free_plan(cfg)
     return {
         "name": SERVICE_NAME,
-        "title": "AI Game Atlas MCP",
+        "brand": BRAND,
+        "title": BRAND_FULL,
         "version": SERVICE_VERSION,
         "agent_v": AGENT_V,
         "description": (
-            "Free, deterministic data for AI-made indie games and game-development prompts: 258 verified "
+            "PlayForge — free, deterministic data for AI-made indie games and game-development prompts: 258 verified "
             "AI indie games (with the store's own AI disclosure excerpt), 105 original game prompts "
             "(10 free full samples; paid prompts show a 2-line preview and 'Coming soon' price only), "
             "60 prompt categories and 64 Build Your Own platforms, toolkits, assets and creators."
@@ -693,7 +700,12 @@ def build_server_card(cfg: Config) -> dict:
             "window_seconds": cfg.rate_limit_window_seconds,
             "applies_to": "POST /mcp tools/call and /api/* only",
         },
-        "links": {"github": REPO_URL, "tool_hub": TOOL_HUB_URL},
+        "links": {
+            "website": SITE_URL,
+            "website_note": "PlayForge site is planned (not live yet).",
+            "github": REPO_URL,
+            "tool_hub": TOOL_HUB_URL,
+        },
     }
 
 
@@ -736,16 +748,17 @@ def build_openapi(cfg: Config, base_url: str) -> dict:
     return {
         "openapi": "3.1.0",
         "info": {
-            "title": "AI Game Atlas MCP — REST Actions",
+            "title": "PlayForge — AI Game Atlas MCP — REST Actions",
             "version": SERVICE_VERSION,
             "description": (
-                f"Free, deterministic, read-only data for AI-made indie games and game-development prompts: "
+                f"PlayForge — free, deterministic, read-only data for AI-made indie games and game-development prompts: "
                 f"258 verified AI indie games, 105 original game prompts (10 free full samples; paid prompts "
                 f"preview only, Coming soon), 60 prompt categories and 64 Build Your Own resources. "
                 f"No auth. Free {cfg.free_calls_per_day} calls per client key per UTC day. No purchase links."
             ),
         },
         "servers": [{"url": base_url}],
+        "externalDocs": {"description": "PlayForge (planned site)", "url": SITE_URL},
         "paths": paths,
         "components": {"schemas": schemas},
         "security": [],
@@ -763,7 +776,7 @@ def build_index_html(cfg: Config, base_url: str) -> str:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Game Atlas MCP — {SERVICE_NAME}</title>
+<title>PlayForge — AI Game Atlas MCP</title>
 <style>
   body {{ font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; background:#f6f8fc; color:#0d1b3a; margin:0; padding:40px 20px; line-height:1.55; }}
   main {{ max-width: 880px; margin: 0 auto; background:#ffffff; border:1px solid #d8e1f2; border-radius:18px; padding:34px 36px; box-shadow:0 10px 30px rgba(22,58,130,.06); }}
@@ -779,8 +792,8 @@ def build_index_html(cfg: Config, base_url: str) -> str:
 </head>
 <body>
 <main>
-  <h1>AI Game Atlas MCP</h1>
-  <p class="sub">Free, deterministic, read-only data for AI-made indie games and game-development prompts.</p>
+  <h1>PlayForge <span style="font-weight:600;color:#4a5b7d">— AI Game Atlas MCP</span></h1>
+  <p class="sub">Free, deterministic, read-only data for AI-made indie games and game-development prompts. Part of PlayForge (planned site: <a href="{SITE_URL}">{SITE_URL}</a>).</p>
   <p><span class="pill">{ds['games']} AI indie games</span><span class="pill">{ds['prompts']} game prompts ({ds['free_sample_prompts']} free samples)</span><span class="pill">{ds['prompt_subcategories']} prompt categories</span><span class="pill">{ds['resources']} Build Your Own resources</span><span class="pill">free {free['free_calls_per_day']} calls / day / client key (UTC)</span><span class="pill">no auth</span><span class="pill">no paid plans</span></p>
   <h2>Tools</h2>
   <table><tr><th>Tool</th><th>What it does</th></tr>{rows}</table>
@@ -798,7 +811,7 @@ def build_index_html(cfg: Config, base_url: str) -> str:
 
 curl -s -X POST {base_url}/mcp -H 'Content-Type: application/json' \\
   -d '{{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{{"name":"search_ai_indie_games","arguments":{{"query":"AI companion","platform":"Steam","limit":3}}}}}}'</pre>
-  <p>More: <a href="/llms.txt">/llms.txt</a> · <a href="/openapi.json">/openapi.json</a> · <a href="/.well-known/mcp/server-card.json">server card</a> · <a href="{REPO_URL}">GitHub</a> · <a href="{TOOL_HUB_URL}">MCPlix Tool Hub</a></p>
+  <p>More: <a href="/llms.txt">/llms.txt</a> · <a href="/openapi.json">/openapi.json</a> · <a href="/.well-known/mcp/server-card.json">server card</a> · <a href="{REPO_URL}">GitHub</a> · <a href="{SITE_URL}">PlayForge (planned site)</a> · <a href="{TOOL_HUB_URL}">MCPlix Tool Hub</a></p>
 </main>
 </body>
 </html>
@@ -1005,6 +1018,8 @@ class Handler(BaseHTTPRequestHandler):
     def _service_info(self) -> dict:
         return {
             "service": SERVICE_NAME,
+            "brand": BRAND,
+            "website": SITE_URL,
             "service_version": SERVICE_VERSION,
             "transport": "HTTP POST JSON-RPC 2.0 (MCP, streamable-http, stateless)",
             "endpoints": {
